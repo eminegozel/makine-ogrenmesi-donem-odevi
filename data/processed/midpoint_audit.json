@@ -1,0 +1,46 @@
+{
+  "source_commit": "65be5782f3c4405ca07830ebca6d87484d521857",
+  "counts": [
+    {
+      "season": 2022,
+      "races": 22,
+      "pilot_races": 438,
+      "midpoint_candidates": 400,
+      "missing_target": 0
+    },
+    {
+      "season": 2023,
+      "races": 22,
+      "pilot_races": 438,
+      "midpoint_candidates": 408,
+      "missing_target": 0
+    },
+    {
+      "season": 2024,
+      "races": 24,
+      "pilot_races": 478,
+      "midpoint_candidates": 444,
+      "missing_target": 0
+    },
+    {
+      "season": 2025,
+      "races": 24,
+      "pilot_races": 479,
+      "midpoint_candidates": 445,
+      "missing_target": 0
+    }
+  ],
+  "matching": {
+    "both": 1833,
+    "right_only": 5,
+    "left_only": 0
+  },
+  "failed_sources": [],
+  "train_class_counts": {
+    "11+": 572,
+    "4-10": 476,
+    "1-3": 204
+  },
+  "test_target_distribution_inspected": false,
+  "definition": "Each driver completes ceil(scheduled_laps/2); not common-clock midpoint. No survival filter based on eventual result. Candidate table includes forbidden outcome columns for audit only; never feed all columns to a model."
+}

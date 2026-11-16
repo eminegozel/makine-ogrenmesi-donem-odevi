@@ -1,0 +1,31 @@
+{
+  "rows_checked": 213132,
+  "columns_checked": 33,
+  "cell_comparisons": 7033356,
+  "raw_hashes_verified": 193,
+  "mismatched_cells": 0,
+  "errors": [],
+  "source_columns_retained": 29,
+  "added_columns": [
+    "season",
+    "event",
+    "race_id",
+    "period_role"
+  ],
+  "source_columns_omitted": [
+    "dNum",
+    "delR",
+    "ms1",
+    "ms2",
+    "ms3",
+    "pb",
+    "s1T",
+    "s2T",
+    "s3T",
+    "vfl",
+    "vi1",
+    "vi2",
+    "vst"
+  ],
+  "scope": "Local original CSV versus downloaded snapshot; not a user-saved Excel workbook or upstream timing accuracy."
+}
