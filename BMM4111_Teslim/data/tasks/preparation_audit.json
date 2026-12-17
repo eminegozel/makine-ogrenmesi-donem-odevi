@@ -1,0 +1,164 @@
+{
+  "prediction_lap": 20,
+  "weather_max_age_s": 120,
+  "source_sha256": {
+    "data\\processed\\f1_laps_2018_2026.csv": "e0b158f0c881e663863194c92ea8c6a5ee9349a0aa4b6effa21c08e1f4701969",
+    "data\\processed\\race_results_2018_2025.csv": "6a0fd84da72c71232b3e900a30bcf3410cc5e57ca16ec5a2a86161838eb3da26"
+  },
+  "classification_original_future_weather": 30,
+  "classification_weather_missing_after_alignment": 34,
+  "regression_filters": [
+    {
+      "filter": "2018-2025 input",
+      "remaining": 189509
+    },
+    {
+      "filter": "positive target and observed end time",
+      "remaining": 189156,
+      "removed": 353
+    },
+    {
+      "filter": "not generated",
+      "remaining": 189048,
+      "removed": 108
+    },
+    {
+      "filter": "accurate timing flag",
+      "remaining": 162566,
+      "removed": 26482
+    },
+    {
+      "filter": "not deleted (unknown excluded)",
+      "remaining": 160966,
+      "removed": 1600
+    },
+    {
+      "filter": "no pit entry or exit in lap",
+      "remaining": 160966,
+      "removed": 0
+    }
+  ],
+  "regression_weather_missing_after_alignment": 2233,
+  "tables": {
+    "classification": {
+      "rows_by_year": {
+        "2018": 383,
+        "2019": 405,
+        "2020": 309,
+        "2021": 395,
+        "2022": 414,
+        "2023": 413,
+        "2024": 451,
+        "2025": 454
+      },
+      "columns": [
+        "season",
+        "race_id",
+        "driver",
+        "race_date",
+        "team",
+        "circuit_id",
+        "tyre_compound",
+        "tyre_age_laps",
+        "fresh_tyre",
+        "stint",
+        "air_temp_c",
+        "track_temp_c",
+        "humidity_pct",
+        "pressure_mbar",
+        "rainfall",
+        "wind_speed_ms",
+        "wind_direction_sin",
+        "wind_direction_cos",
+        "weather_age_s",
+        "weather_missing",
+        "track_yellow",
+        "track_safety_car",
+        "track_red",
+        "track_vsc",
+        "track_vsc_ending",
+        "track_status_missing",
+        "finish_group"
+      ],
+      "total_rows": 3224
+    },
+    "regression": {
+      "rows_by_year": {
+        "2018": 18213,
+        "2019": 20723,
+        "2020": 15151,
+        "2021": 20560,
+        "2022": 19395,
+        "2023": 20908,
+        "2024": 23256,
+        "2025": 22760
+      },
+      "columns": [
+        "season",
+        "race_id",
+        "driver",
+        "race_date",
+        "team",
+        "circuit_id",
+        "tyre_compound",
+        "lap_number",
+        "tyre_age_laps",
+        "fresh_tyre",
+        "stint",
+        "air_temp_c",
+        "track_temp_c",
+        "humidity_pct",
+        "pressure_mbar",
+        "rainfall",
+        "wind_speed_ms",
+        "wind_direction_sin",
+        "wind_direction_cos",
+        "weather_age_s",
+        "weather_missing",
+        "track_yellow",
+        "track_safety_car",
+        "track_red",
+        "track_vsc",
+        "track_vsc_ending",
+        "track_status_missing",
+        "lap_time_s"
+      ],
+      "total_rows": 160966
+    },
+    "clustering": {
+      "rows_by_year": {
+        "2018": 351,
+        "2019": 381,
+        "2020": 290,
+        "2021": 376,
+        "2022": 366,
+        "2023": 393,
+        "2024": 433,
+        "2025": 412
+      },
+      "columns": [
+        "season",
+        "race_id",
+        "driver",
+        "race_date",
+        "ratio_hard",
+        "ratio_medium",
+        "ratio_soft",
+        "ratio_intermediate",
+        "ratio_wet",
+        "ratio_supersoft",
+        "ratio_ultrasoft",
+        "ratio_hypersoft",
+        "stint_count",
+        "new_tyre_stint_ratio"
+      ],
+      "total_rows": 3002
+    }
+  },
+  "cluster_exclusions": {
+    "less_than_80pct_observed_race_distance": 314,
+    "less_than_95pct_known_tyre_and_stint": 33,
+    "race_fewer_than_20_observed_laps": 20
+  },
+  "test_scored": false
+}

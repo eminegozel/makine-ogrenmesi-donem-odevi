@@ -1,0 +1,86 @@
+[
+  {
+    "scope": "time_cv",
+    "selected": "direct_ann16",
+    "pair_logistic": 0.4817625749424913,
+    "direct_logistic": 0.48534133927439366,
+    "pair_ann8": 0.4817625749424913,
+    "pair_ann16": 0.4817625749424913,
+    "direct_ann8": 0.4949443931243094,
+    "direct_ann16": 0.4988946095745259,
+    "grid": 0.48572746291365543,
+    "majority": 0.13324048282265555
+  },
+  {
+    "scope": "inner1",
+    "selected": "direct_ann16",
+    "pair_logistic": 0.48455608718766613,
+    "direct_logistic": 0.4754451062721739,
+    "pair_ann8": 0.4851780967570441,
+    "pair_ann16": 0.48563161149627315,
+    "direct_ann8": 0.49041619199513936,
+    "direct_ann16": 0.4965845349303996,
+    "grid": 0.4781138677244541,
+    "majority": 0.13326256192498231
+  },
+  {
+    "scope": "inner2",
+    "selected": "direct_ann8",
+    "pair_logistic": 0.4424523429786587,
+    "direct_logistic": 0.444813223535028,
+    "pair_ann8": 0.43927773980405566,
+    "pair_ann16": 0.43927773980405566,
+    "direct_ann8": 0.45009200490403495,
+    "direct_ann16": 0.4422647527910686,
+    "grid": 0.46030709144518717,
+    "majority": 0.13326256192498231
+  },
+  {
+    "scope": "inner3",
+    "selected": "direct_ann16",
+    "pair_logistic": 0.46028154802590887,
+    "direct_logistic": 0.45841801473380417,
+    "pair_ann8": 0.4607350627651379,
+    "pair_ann16": 0.4607350627651379,
+    "direct_ann8": 0.4599027872712083,
+    "direct_ann16": 0.4617250919506559,
+    "grid": 0.46826756421290106,
+    "majority": 0.13326256192498231
+  },
+  {
+    "scope": "inner4",
+    "selected": "pair_logistic",
+    "pair_logistic": 0.4718952142260413,
+    "direct_logistic": 0.4503480562879059,
+    "pair_ann8": 0.4685845566296694,
+    "pair_ann16": 0.4685845566296694,
+    "direct_ann8": 0.46564701797784497,
+    "direct_ann16": 0.45900508847877264,
+    "grid": 0.4575570992345123,
+    "majority": 0.13326256192498231
+  },
+  {
+    "scope": "inner5",
+    "selected": "direct_ann8",
+    "pair_logistic": 0.5038631210059782,
+    "direct_logistic": 0.49305916305916303,
+    "pair_ann8": 0.5050876108018966,
+    "pair_ann16": 0.5050876108018966,
+    "direct_ann8": 0.5171861471861472,
+    "direct_ann16": 0.5134137291280149,
+    "grid": 0.47508310900424827,
+    "majority": 0.13333333333333333
+  },
+  {
+    "scope": "final_cv",
+    "selected": "direct_ann16",
+    "pair_logistic": 0.47325523666291947,
+    "direct_logistic": 0.47835810387235417,
+    "pair_ann8": 0.47263116937218547,
+    "pair_ann16": 0.4663660764404258,
+    "direct_ann8": 0.4694773549916052,
+    "direct_ann16": 0.48026150910909277,
+    "grid": 0.46838110222078777,
+    "majority": 0.13327832783278326
+  }
+]

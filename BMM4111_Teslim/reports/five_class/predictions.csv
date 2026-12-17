@@ -1,0 +1,2318 @@
+race_id,driver,season,part,result_order,actual,direct_ann16,grid,majority,scope,fold,direct_ann8,pair_logistic,direct_logistic,pair_ann8,pair_ann16
+2022_Monaco Grand Prix,ALB,2022,train,18,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,ALO,2022,train,7,3,3.0,3,4,outer,1,,,,,
+2022_Monaco Grand Prix,BOT,2022,train,9,3,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,GAS,2022,train,11,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,HAM,2022,train,8,3,3.0,3,4,outer,1,,,,,
+2022_Monaco Grand Prix,LAT,2022,train,15,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,LEC,2022,train,4,3,0.0,0,4,outer,1,,,,,
+2022_Monaco Grand Prix,MAG,2022,train,20,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,MSC,2022,train,19,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,NOR,2022,train,6,3,3.0,3,4,outer,1,,,,,
+2022_Monaco Grand Prix,OCO,2022,train,12,4,3.0,3,4,outer,1,,,,,
+2022_Monaco Grand Prix,PER,2022,train,1,0,2.0,2,4,outer,1,,,,,
+2022_Monaco Grand Prix,RIC,2022,train,13,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,RUS,2022,train,5,3,3.0,3,4,outer,1,,,,,
+2022_Monaco Grand Prix,SAI,2022,train,2,1,1.0,1,4,outer,1,,,,,
+2022_Monaco Grand Prix,STR,2022,train,14,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,TSU,2022,train,17,4,4.0,4,4,outer,1,,,,,
+2022_Monaco Grand Prix,VER,2022,train,3,2,3.0,3,4,outer,1,,,,,
+2022_Monaco Grand Prix,VET,2022,train,10,3,3.0,3,4,outer,1,,,,,
+2022_Monaco Grand Prix,ZHO,2022,train,16,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,ALB,2022,train,13,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,ALO,2022,train,6,3,3.0,3,4,outer,1,,,,,
+2022_French Grand Prix,BOT,2022,train,14,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,GAS,2022,train,12,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,HAM,2022,train,2,1,3.0,3,4,outer,1,,,,,
+2022_French Grand Prix,LAT,2022,train,17,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,LEC,2022,train,19,4,0.0,0,4,outer,1,,,,,
+2022_French Grand Prix,MAG,2022,train,18,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,MSC,2022,train,15,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,NOR,2022,train,7,3,3.0,3,4,outer,1,,,,,
+2022_French Grand Prix,OCO,2022,train,8,3,4.0,3,4,outer,1,,,,,
+2022_French Grand Prix,PER,2022,train,4,3,2.0,2,4,outer,1,,,,,
+2022_French Grand Prix,RIC,2022,train,9,3,3.0,3,4,outer,1,,,,,
+2022_French Grand Prix,RUS,2022,train,3,2,3.0,3,4,outer,1,,,,,
+2022_French Grand Prix,SAI,2022,train,5,3,3.0,4,4,outer,1,,,,,
+2022_French Grand Prix,STR,2022,train,10,3,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,TSU,2022,train,20,4,3.0,3,4,outer,1,,,,,
+2022_French Grand Prix,VER,2022,train,1,0,1.0,1,4,outer,1,,,,,
+2022_French Grand Prix,VET,2022,train,11,4,4.0,4,4,outer,1,,,,,
+2022_French Grand Prix,ZHO,2022,train,16,4,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,ALB,2022,train,10,3,3.0,3,4,outer,1,,,,,
+2022_Belgian Grand Prix,ALO,2022,train,5,3,3.0,2,4,outer,1,,,,,
+2022_Belgian Grand Prix,BOT,2022,train,19,4,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,GAS,2022,train,9,3,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,HAM,2022,train,20,4,3.0,3,4,outer,1,,,,,
+2022_Belgian Grand Prix,LAT,2022,train,18,4,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,LEC,2022,train,6,3,3.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,MAG,2022,train,16,4,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,MSC,2022,train,17,4,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,NOR,2022,train,12,4,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,OCO,2022,train,7,3,3.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,PER,2022,train,2,1,2.0,1,4,outer,1,,,,,
+2022_Belgian Grand Prix,RIC,2022,train,15,4,3.0,3,4,outer,1,,,,,
+2022_Belgian Grand Prix,RUS,2022,train,4,3,3.0,3,4,outer,1,,,,,
+2022_Belgian Grand Prix,SAI,2022,train,3,2,1.0,0,4,outer,1,,,,,
+2022_Belgian Grand Prix,STR,2022,train,11,4,4.0,3,4,outer,1,,,,,
+2022_Belgian Grand Prix,TSU,2022,train,13,4,4.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,VER,2022,train,1,0,0.0,4,4,outer,1,,,,,
+2022_Belgian Grand Prix,VET,2022,train,8,3,4.0,3,4,outer,1,,,,,
+2022_Belgian Grand Prix,ZHO,2022,train,14,4,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,ALB,2022,train,13,4,4.0,3,4,outer,1,,,,,
+2022_United States Grand Prix,ALO,2022,train,7,3,3.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,BOT,2022,train,19,4,3.0,3,4,outer,1,,,,,
+2022_United States Grand Prix,GAS,2022,train,14,4,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,HAM,2022,train,2,1,3.0,2,4,outer,1,,,,,
+2022_United States Grand Prix,LAT,2022,train,17,4,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,LEC,2022,train,3,2,2.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,MAG,2022,train,9,3,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,MSC,2022,train,15,4,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,NOR,2022,train,6,3,3.0,3,4,outer,1,,,,,
+2022_United States Grand Prix,OCO,2022,train,11,4,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,PER,2022,train,4,3,3.0,3,4,outer,1,,,,,
+2022_United States Grand Prix,RIC,2022,train,16,4,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,RUS,2022,train,5,3,3.0,3,4,outer,1,,,,,
+2022_United States Grand Prix,SAI,2022,train,20,4,0.0,0,4,outer,1,,,,,
+2022_United States Grand Prix,STR,2022,train,18,4,3.0,3,4,outer,1,,,,,
+2022_United States Grand Prix,TSU,2022,train,10,3,4.0,4,4,outer,1,,,,,
+2022_United States Grand Prix,VER,2022,train,1,0,1.0,1,4,outer,1,,,,,
+2022_United States Grand Prix,VET,2022,train,8,3,4.0,3,4,outer,1,,,,,
+2022_United States Grand Prix,ZHO,2022,train,12,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,ALB,2022,train,13,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,ALO,2022,train,20,4,4.0,3,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,BOT,2022,train,15,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,GAS,2022,train,14,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,HAM,2022,train,18,4,3.0,3,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,LAT,2022,train,19,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,LEC,2022,train,2,1,2.0,2,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,MAG,2022,train,17,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,MSC,2022,train,16,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,NOR,2022,train,6,3,3.0,3,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,OCO,2022,train,7,3,3.0,3,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,PER,2022,train,3,2,1.0,1,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,RIC,2022,train,9,3,3.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,RUS,2022,train,5,3,3.0,3,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,SAI,2022,train,4,3,3.0,3,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,STR,2022,train,8,3,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,TSU,2022,train,11,4,4.0,4,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,VER,2022,train,1,0,0.0,0,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,VET,2022,train,10,3,3.0,3,4,outer,1,,,,,
+2022_Abu Dhabi Grand Prix,ZHO,2022,train,12,4,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,ALB,2023,train,10,3,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,ALO,2023,train,3,2,3.0,3,4,outer,1,,,,,
+2023_Bahrain Grand Prix,BOT,2023,train,8,3,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,DEV,2023,train,14,4,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,GAS,2023,train,9,3,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,HAM,2023,train,5,3,3.0,3,4,outer,1,,,,,
+2023_Bahrain Grand Prix,HUL,2023,train,15,4,3.0,3,4,outer,1,,,,,
+2023_Bahrain Grand Prix,LEC,2023,train,19,4,2.0,2,4,outer,1,,,,,
+2023_Bahrain Grand Prix,MAG,2023,train,13,4,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,NOR,2023,train,17,4,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,OCO,2023,train,18,4,3.0,3,4,outer,1,,,,,
+2023_Bahrain Grand Prix,PER,2023,train,2,1,1.0,1,4,outer,1,,,,,
+2023_Bahrain Grand Prix,PIA,2023,train,20,4,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,RUS,2023,train,7,3,3.0,3,4,outer,1,,,,,
+2023_Bahrain Grand Prix,SAI,2023,train,4,3,3.0,3,4,outer,1,,,,,
+2023_Bahrain Grand Prix,SAR,2023,train,12,4,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,STR,2023,train,6,3,3.0,3,4,outer,1,,,,,
+2023_Bahrain Grand Prix,TSU,2023,train,11,4,4.0,4,4,outer,1,,,,,
+2023_Bahrain Grand Prix,VER,2023,train,1,0,0.0,0,4,outer,1,,,,,
+2023_Bahrain Grand Prix,ZHO,2023,train,16,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,ALB,2023,train,14,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,ALO,2023,train,3,2,1.0,1,4,outer,1,,,,,
+2023_Miami Grand Prix,BOT,2023,train,13,4,4.0,3,4,outer,1,,,,,
+2023_Miami Grand Prix,DEV,2023,train,18,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,GAS,2023,train,8,3,3.0,3,4,outer,1,,,,,
+2023_Miami Grand Prix,HAM,2023,train,6,3,3.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,HUL,2023,train,15,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,LEC,2023,train,7,3,3.0,3,4,outer,1,,,,,
+2023_Miami Grand Prix,MAG,2023,train,10,3,3.0,3,4,outer,1,,,,,
+2023_Miami Grand Prix,NOR,2023,train,17,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,OCO,2023,train,9,3,3.0,3,4,outer,1,,,,,
+2023_Miami Grand Prix,PER,2023,train,2,1,0.0,0,4,outer,1,,,,,
+2023_Miami Grand Prix,PIA,2023,train,19,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,RUS,2023,train,4,3,3.0,3,4,outer,1,,,,,
+2023_Miami Grand Prix,SAI,2023,train,5,3,2.0,2,4,outer,1,,,,,
+2023_Miami Grand Prix,SAR,2023,train,20,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,STR,2023,train,12,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,TSU,2023,train,11,4,4.0,4,4,outer,1,,,,,
+2023_Miami Grand Prix,VER,2023,train,1,0,3.0,3,4,outer,1,,,,,
+2023_Miami Grand Prix,ZHO,2023,train,16,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,ALB,2023,train,16,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,ALO,2023,train,7,3,3.0,3,4,outer,1,,,,,
+2023_Spanish Grand Prix,BOT,2023,train,19,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,DEV,2023,train,14,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,GAS,2023,train,10,3,3.0,3,4,outer,1,,,,,
+2023_Spanish Grand Prix,HAM,2023,train,2,1,3.0,3,4,outer,1,,,,,
+2023_Spanish Grand Prix,HUL,2023,train,15,4,4.0,3,4,outer,1,,,,,
+2023_Spanish Grand Prix,LEC,2023,train,11,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,MAG,2023,train,18,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,NOR,2023,train,17,4,2.0,2,4,outer,1,,,,,
+2023_Spanish Grand Prix,OCO,2023,train,8,3,3.0,3,4,outer,1,,,,,
+2023_Spanish Grand Prix,PER,2023,train,4,3,3.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,PIA,2023,train,13,4,3.0,3,4,outer,1,,,,,
+2023_Spanish Grand Prix,RUS,2023,train,3,2,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,SAI,2023,train,5,3,1.0,1,4,outer,1,,,,,
+2023_Spanish Grand Prix,SAR,2023,train,20,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,STR,2023,train,6,3,3.0,3,4,outer,1,,,,,
+2023_Spanish Grand Prix,TSU,2023,train,12,4,4.0,4,4,outer,1,,,,,
+2023_Spanish Grand Prix,VER,2023,train,1,0,0.0,0,4,outer,1,,,,,
+2023_Spanish Grand Prix,ZHO,2023,train,9,3,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,ALB,2023,train,11,4,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,ALO,2023,train,9,3,3.0,3,4,outer,1,,,,,
+2023_Hungarian Grand Prix,BOT,2023,train,12,4,3.0,3,4,outer,1,,,,,
+2023_Hungarian Grand Prix,GAS,2023,train,20,4,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,HAM,2023,train,4,3,0.0,0,4,outer,1,,,,,
+2023_Hungarian Grand Prix,HUL,2023,train,14,4,4.0,3,4,outer,1,,,,,
+2023_Hungarian Grand Prix,LEC,2023,train,7,3,3.0,3,4,outer,1,,,,,
+2023_Hungarian Grand Prix,MAG,2023,train,17,4,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,NOR,2023,train,2,1,2.0,2,4,outer,1,,,,,
+2023_Hungarian Grand Prix,OCO,2023,train,19,4,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,PER,2023,train,3,2,3.0,3,4,outer,1,,,,,
+2023_Hungarian Grand Prix,PIA,2023,train,5,3,3.0,3,4,outer,1,,,,,
+2023_Hungarian Grand Prix,RIC,2023,train,13,4,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,RUS,2023,train,6,3,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,SAI,2023,train,8,3,3.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,SAR,2023,train,18,4,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,STR,2023,train,10,3,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,TSU,2023,train,15,4,4.0,4,4,outer,1,,,,,
+2023_Hungarian Grand Prix,VER,2023,train,1,0,1.0,1,4,outer,1,,,,,
+2023_Hungarian Grand Prix,ZHO,2023,train,16,4,3.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,ALB,2024,train,9,3,3.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,ALO,2024,train,11,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,BOT,2024,train,13,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,GAS,2024,train,10,3,4.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,HAM,2024,train,7,3,3.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,HUL,2024,train,19,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,LEC,2024,train,1,0,0.0,0,4,outer,1,,,,,
+2024_Monaco Grand Prix,MAG,2024,train,20,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,NOR,2024,train,4,3,3.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,OCO,2024,train,17,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,PER,2024,train,18,4,3.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,PIA,2024,train,2,1,1.0,1,4,outer,1,,,,,
+2024_Monaco Grand Prix,RIC,2024,train,12,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,RUS,2024,train,5,3,3.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,SAI,2024,train,3,2,2.0,2,4,outer,1,,,,,
+2024_Monaco Grand Prix,SAR,2024,train,15,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,STR,2024,train,14,4,4.0,4,4,outer,1,,,,,
+2024_Monaco Grand Prix,TSU,2024,train,8,3,3.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,VER,2024,train,6,3,3.0,3,4,outer,1,,,,,
+2024_Monaco Grand Prix,ZHO,2024,train,16,4,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,ALB,2024,train,17,4,4.0,3,4,outer,1,,,,,
+2024_Canadian Grand Prix,ALO,2024,train,6,3,3.0,3,4,outer,1,,,,,
+2024_Canadian Grand Prix,BOT,2024,train,13,4,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,GAS,2024,train,9,3,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,HAM,2024,train,4,3,3.0,3,4,outer,1,,,,,
+2024_Canadian Grand Prix,HUL,2024,train,11,4,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,LEC,2024,train,19,4,3.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,MAG,2024,train,12,4,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,NOR,2024,train,2,1,2.0,2,4,outer,1,,,,,
+2024_Canadian Grand Prix,OCO,2024,train,10,3,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,PER,2024,train,18,4,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,PIA,2024,train,5,3,3.0,3,4,outer,1,,,,,
+2024_Canadian Grand Prix,RIC,2024,train,8,3,3.0,3,4,outer,1,,,,,
+2024_Canadian Grand Prix,RUS,2024,train,3,2,0.0,0,4,outer,1,,,,,
+2024_Canadian Grand Prix,SAI,2024,train,16,4,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,SAR,2024,train,20,4,4.0,4,4,outer,1,,,,,
+2024_Canadian Grand Prix,STR,2024,train,7,3,3.0,3,4,outer,1,,,,,
+2024_Canadian Grand Prix,TSU,2024,train,14,4,3.0,3,4,outer,1,,,,,
+2024_Canadian Grand Prix,VER,2024,train,1,0,1.0,1,4,outer,1,,,,,
+2024_Canadian Grand Prix,ZHO,2024,train,15,4,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,ALB,2024,train,15,4,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,ALO,2024,train,18,4,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,BOT,2024,train,16,4,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,GAS,2024,train,10,3,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,HAM,2024,train,4,3,3.0,3,4,outer,1,,,,,
+2024_Austrian Grand Prix,HUL,2024,train,6,3,3.0,3,4,outer,1,,,,,
+2024_Austrian Grand Prix,LEC,2024,train,11,4,3.0,3,4,outer,1,,,,,
+2024_Austrian Grand Prix,MAG,2024,train,8,3,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,NOR,2024,train,20,4,1.0,1,4,outer,1,,,,,
+2024_Austrian Grand Prix,OCO,2024,train,12,4,3.0,3,4,outer,1,,,,,
+2024_Austrian Grand Prix,PER,2024,train,7,3,3.0,3,4,outer,1,,,,,
+2024_Austrian Grand Prix,PIA,2024,train,2,1,3.0,3,4,outer,1,,,,,
+2024_Austrian Grand Prix,RIC,2024,train,9,3,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,RUS,2024,train,1,0,2.0,2,4,outer,1,,,,,
+2024_Austrian Grand Prix,SAI,2024,train,3,2,3.0,3,4,outer,1,,,,,
+2024_Austrian Grand Prix,SAR,2024,train,19,4,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,STR,2024,train,13,4,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,TSU,2024,train,14,4,4.0,4,4,outer,1,,,,,
+2024_Austrian Grand Prix,VER,2024,train,5,3,0.0,0,4,outer,1,,,,,
+2024_Austrian Grand Prix,ZHO,2024,train,17,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,ALB,2024,train,9,3,3.0,3,4,outer,1,,,,,
+2024_Italian Grand Prix,ALO,2024,train,11,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,BOT,2024,train,16,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,COL,2024,train,12,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,GAS,2024,train,15,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,HAM,2024,train,5,3,3.0,3,4,outer,1,,,,,
+2024_Italian Grand Prix,HUL,2024,train,17,4,3.0,3,4,outer,1,,,,,
+2024_Italian Grand Prix,LEC,2024,train,1,0,2.0,3,4,outer,1,,,,,
+2024_Italian Grand Prix,MAG,2024,train,10,3,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,NOR,2024,train,3,2,0.0,0,4,outer,1,,,,,
+2024_Italian Grand Prix,OCO,2024,train,14,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,PER,2024,train,8,3,3.0,3,4,outer,1,,,,,
+2024_Italian Grand Prix,PIA,2024,train,2,1,1.0,1,4,outer,1,,,,,
+2024_Italian Grand Prix,RIC,2024,train,13,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,RUS,2024,train,7,3,3.0,2,4,outer,1,,,,,
+2024_Italian Grand Prix,SAI,2024,train,4,3,3.0,3,4,outer,1,,,,,
+2024_Italian Grand Prix,STR,2024,train,19,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,TSU,2024,train,20,4,4.0,4,4,outer,1,,,,,
+2024_Italian Grand Prix,VER,2024,train,6,3,3.0,3,4,outer,1,,,,,
+2024_Italian Grand Prix,ZHO,2024,train,18,4,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,ALB,2024,train,18,4,3.0,3,4,outer,1,,,,,
+2024_São Paulo Grand Prix,ALO,2024,train,14,4,4.0,3,4,outer,1,,,,,
+2024_São Paulo Grand Prix,BEA,2024,train,12,4,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,BOT,2024,train,13,4,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,COL,2024,train,17,4,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,GAS,2024,train,3,2,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,HAM,2024,train,10,3,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,HUL,2024,train,20,4,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,LAW,2024,train,9,3,3.0,3,4,outer,1,,,,,
+2024_São Paulo Grand Prix,LEC,2024,train,5,3,3.0,3,4,outer,1,,,,,
+2024_São Paulo Grand Prix,NOR,2024,train,6,3,0.0,0,4,outer,1,,,,,
+2024_São Paulo Grand Prix,OCO,2024,train,2,1,3.0,3,4,outer,1,,,,,
+2024_São Paulo Grand Prix,PER,2024,train,11,4,4.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,PIA,2024,train,8,3,3.0,3,4,outer,1,,,,,
+2024_São Paulo Grand Prix,RUS,2024,train,4,3,1.0,1,4,outer,1,,,,,
+2024_São Paulo Grand Prix,SAI,2024,train,16,4,3.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,STR,2024,train,19,4,4.0,3,4,outer,1,,,,,
+2024_São Paulo Grand Prix,TSU,2024,train,7,3,2.0,2,4,outer,1,,,,,
+2024_São Paulo Grand Prix,VER,2024,train,1,0,3.0,4,4,outer,1,,,,,
+2024_São Paulo Grand Prix,ZHO,2024,train,15,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,ALB,2025,train,5,3,3.0,3,4,outer,1,,,,,
+2025_Miami Grand Prix,ALO,2025,train,15,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,ANT,2025,train,6,3,3.0,2,4,outer,1,,,,,
+2025_Miami Grand Prix,BEA,2025,train,19,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,BOR,2025,train,18,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,DOO,2025,train,20,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,GAS,2025,train,13,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,HAD,2025,train,11,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,HAM,2025,train,8,3,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,HUL,2025,train,14,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,LAW,2025,train,17,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,LEC,2025,train,7,3,3.0,3,4,outer,1,,,,,
+2025_Miami Grand Prix,NOR,2025,train,2,1,1.0,1,4,outer,1,,,,,
+2025_Miami Grand Prix,OCO,2025,train,12,4,3.0,3,4,outer,1,,,,,
+2025_Miami Grand Prix,PIA,2025,train,1,0,2.0,3,4,outer,1,,,,,
+2025_Miami Grand Prix,RUS,2025,train,3,2,3.0,3,4,outer,1,,,,,
+2025_Miami Grand Prix,SAI,2025,train,9,3,3.0,3,4,outer,1,,,,,
+2025_Miami Grand Prix,STR,2025,train,16,4,4.0,4,4,outer,1,,,,,
+2025_Miami Grand Prix,TSU,2025,train,10,3,3.0,3,4,outer,1,,,,,
+2025_Miami Grand Prix,VER,2025,train,4,3,0.0,0,4,outer,1,,,,,
+2025_British Grand Prix,ALB,2025,train,8,3,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,ALO,2025,train,9,3,3.0,3,4,outer,1,,,,,
+2025_British Grand Prix,ANT,2025,train,16,4,3.0,3,4,outer,1,,,,,
+2025_British Grand Prix,BEA,2025,train,11,4,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,BOR,2025,train,18,4,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,COL,2025,train,20,4,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,GAS,2025,train,6,3,3.0,3,4,outer,1,,,,,
+2025_British Grand Prix,HAD,2025,train,17,4,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,HAM,2025,train,4,3,3.0,3,4,outer,1,,,,,
+2025_British Grand Prix,HUL,2025,train,3,2,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,LAW,2025,train,19,4,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,LEC,2025,train,14,4,3.0,3,4,outer,1,,,,,
+2025_British Grand Prix,NOR,2025,train,1,0,2.0,2,4,outer,1,,,,,
+2025_British Grand Prix,OCO,2025,train,13,4,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,PIA,2025,train,2,1,1.0,1,4,outer,1,,,,,
+2025_British Grand Prix,RUS,2025,train,10,3,3.0,3,4,outer,1,,,,,
+2025_British Grand Prix,SAI,2025,train,12,4,4.0,3,4,outer,1,,,,,
+2025_British Grand Prix,STR,2025,train,7,3,4.0,4,4,outer,1,,,,,
+2025_British Grand Prix,TSU,2025,train,15,4,3.0,4,4,outer,1,,,,,
+2025_British Grand Prix,VER,2025,train,5,3,0.0,0,4,outer,1,,,,,
+2022_Saudi Arabian Grand Prix,ALB,2022,train,14,4,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,ALO,2022,train,16,4,,3,4,outer,2,3.0,,,,
+2022_Saudi Arabian Grand Prix,BOT,2022,train,15,4,,3,4,outer,2,3.0,,,,
+2022_Saudi Arabian Grand Prix,GAS,2022,train,8,3,,3,4,outer,2,3.0,,,,
+2022_Saudi Arabian Grand Prix,HAM,2022,train,10,3,,4,4,outer,2,3.0,,,,
+2022_Saudi Arabian Grand Prix,HUL,2022,train,12,4,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,LAT,2022,train,18,4,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,LEC,2022,train,2,1,,1,4,outer,2,0.0,,,,
+2022_Saudi Arabian Grand Prix,MAG,2022,train,9,3,,3,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,MSC,2022,train,20,4,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,NOR,2022,train,7,3,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,OCO,2022,train,6,3,,3,4,outer,2,3.0,,,,
+2022_Saudi Arabian Grand Prix,PER,2022,train,4,3,,0,4,outer,2,2.0,,,,
+2022_Saudi Arabian Grand Prix,RIC,2022,train,17,4,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,RUS,2022,train,5,3,,3,4,outer,2,3.0,,,,
+2022_Saudi Arabian Grand Prix,SAI,2022,train,3,2,,2,4,outer,2,1.0,,,,
+2022_Saudi Arabian Grand Prix,STR,2022,train,13,4,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,TSU,2022,train,19,4,,4,4,outer,2,4.0,,,,
+2022_Saudi Arabian Grand Prix,VER,2022,train,1,0,,3,4,outer,2,3.0,,,,
+2022_Saudi Arabian Grand Prix,ZHO,2022,train,11,4,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,ALB,2022,train,20,4,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,ALO,2022,train,5,3,,3,4,outer,2,3.0,,,,
+2022_British Grand Prix,BOT,2022,train,17,4,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,GAS,2022,train,16,4,,4,4,outer,2,3.0,,,,
+2022_British Grand Prix,HAM,2022,train,3,2,,3,4,outer,2,3.0,,,,
+2022_British Grand Prix,LAT,2022,train,12,4,,3,4,outer,2,4.0,,,,
+2022_British Grand Prix,LEC,2022,train,4,3,,2,4,outer,2,3.0,,,,
+2022_British Grand Prix,MAG,2022,train,10,3,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,MSC,2022,train,8,3,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,NOR,2022,train,6,3,,3,4,outer,2,3.0,,,,
+2022_British Grand Prix,OCO,2022,train,15,4,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,PER,2022,train,2,1,,3,4,outer,2,2.0,,,,
+2022_British Grand Prix,RIC,2022,train,13,4,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,RUS,2022,train,18,4,,3,4,outer,2,3.0,,,,
+2022_British Grand Prix,SAI,2022,train,1,0,,0,4,outer,2,0.0,,,,
+2022_British Grand Prix,STR,2022,train,11,4,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,TSU,2022,train,14,4,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,VER,2022,train,7,3,,1,4,outer,2,1.0,,,,
+2022_British Grand Prix,VET,2022,train,9,3,,4,4,outer,2,4.0,,,,
+2022_British Grand Prix,ZHO,2022,train,19,4,,3,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,ALB,2022,train,12,4,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,ALO,2022,train,10,3,,4,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,BOT,2022,train,11,4,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,GAS,2022,train,15,4,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,HAM,2022,train,3,2,,3,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,LAT,2022,train,19,4,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,LEC,2022,train,1,0,,1,4,outer,2,1.0,,,,
+2022_Austrian Grand Prix,MAG,2022,train,8,3,,3,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,MSC,2022,train,6,3,,3,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,NOR,2022,train,7,3,,3,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,OCO,2022,train,5,3,,3,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,PER,2022,train,20,4,,3,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,RIC,2022,train,9,3,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,RUS,2022,train,4,3,,3,4,outer,2,3.0,,,,
+2022_Austrian Grand Prix,SAI,2022,train,18,4,,2,4,outer,2,2.0,,,,
+2022_Austrian Grand Prix,STR,2022,train,13,4,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,TSU,2022,train,16,4,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,VER,2022,train,2,1,,0,4,outer,2,0.0,,,,
+2022_Austrian Grand Prix,VET,2022,train,17,4,,4,4,outer,2,4.0,,,,
+2022_Austrian Grand Prix,ZHO,2022,train,14,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,ALB,2022,train,20,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,ALO,2022,train,7,3,,3,4,outer,2,3.0,,,,
+2022_Japanese Grand Prix,BOT,2022,train,15,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,GAS,2022,train,18,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,HAM,2022,train,5,3,,3,4,outer,2,3.0,,,,
+2022_Japanese Grand Prix,LAT,2022,train,9,3,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,LEC,2022,train,3,2,,1,4,outer,2,1.0,,,,
+2022_Japanese Grand Prix,MAG,2022,train,14,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,MSC,2022,train,17,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,NOR,2022,train,10,3,,3,4,outer,2,3.0,,,,
+2022_Japanese Grand Prix,OCO,2022,train,4,3,,3,4,outer,2,3.0,,,,
+2022_Japanese Grand Prix,PER,2022,train,2,1,,3,4,outer,2,3.0,,,,
+2022_Japanese Grand Prix,RIC,2022,train,11,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,RUS,2022,train,8,3,,3,4,outer,2,3.0,,,,
+2022_Japanese Grand Prix,SAI,2022,train,19,4,,2,4,outer,2,2.0,,,,
+2022_Japanese Grand Prix,STR,2022,train,12,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,TSU,2022,train,13,4,,4,4,outer,2,4.0,,,,
+2022_Japanese Grand Prix,VER,2022,train,1,0,,0,4,outer,2,0.0,,,,
+2022_Japanese Grand Prix,VET,2022,train,6,3,,3,4,outer,2,3.0,,,,
+2022_Japanese Grand Prix,ZHO,2022,train,16,4,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,ALB,2023,train,14,4,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,ALO,2023,train,2,1,,1,4,outer,2,1.0,,,,
+2023_Monaco Grand Prix,BOT,2023,train,11,4,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,DEV,2023,train,12,4,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,GAS,2023,train,7,3,,3,4,outer,2,3.0,,,,
+2023_Monaco Grand Prix,HAM,2023,train,4,3,,3,4,outer,2,3.0,,,,
+2023_Monaco Grand Prix,HUL,2023,train,17,4,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,LEC,2023,train,6,3,,3,4,outer,2,2.0,,,,
+2023_Monaco Grand Prix,MAG,2023,train,19,4,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,NOR,2023,train,9,3,,3,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,OCO,2023,train,3,2,,2,4,outer,2,3.0,,,,
+2023_Monaco Grand Prix,PER,2023,train,16,4,,4,4,outer,2,3.0,,,,
+2023_Monaco Grand Prix,PIA,2023,train,10,3,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,RUS,2023,train,5,3,,3,4,outer,2,3.0,,,,
+2023_Monaco Grand Prix,SAI,2023,train,8,3,,3,4,outer,2,3.0,,,,
+2023_Monaco Grand Prix,SAR,2023,train,18,4,,4,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,STR,2023,train,20,4,,4,4,outer,2,3.0,,,,
+2023_Monaco Grand Prix,TSU,2023,train,15,4,,3,4,outer,2,4.0,,,,
+2023_Monaco Grand Prix,VER,2023,train,1,0,,0,4,outer,2,0.0,,,,
+2023_Monaco Grand Prix,ZHO,2023,train,13,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,ALB,2023,train,14,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,ALO,2023,train,5,3,,3,4,outer,2,3.0,,,,
+2023_Belgian Grand Prix,BOT,2023,train,12,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,GAS,2023,train,11,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,HAM,2023,train,4,3,,2,4,outer,2,3.0,,,,
+2023_Belgian Grand Prix,HUL,2023,train,18,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,LEC,2023,train,3,2,,0,4,outer,2,2.0,,,,
+2023_Belgian Grand Prix,MAG,2023,train,15,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,NOR,2023,train,7,3,,3,4,outer,2,3.0,,,,
+2023_Belgian Grand Prix,OCO,2023,train,8,3,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,PER,2023,train,2,1,,1,4,outer,2,1.0,,,,
+2023_Belgian Grand Prix,PIA,2023,train,20,4,,3,4,outer,2,3.0,,,,
+2023_Belgian Grand Prix,RIC,2023,train,16,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,RUS,2023,train,6,3,,3,4,outer,2,3.0,,,,
+2023_Belgian Grand Prix,SAI,2023,train,19,4,,3,4,outer,2,3.0,,,,
+2023_Belgian Grand Prix,SAR,2023,train,17,4,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,STR,2023,train,9,3,,3,4,outer,2,3.0,,,,
+2023_Belgian Grand Prix,TSU,2023,train,10,3,,4,4,outer,2,4.0,,,,
+2023_Belgian Grand Prix,VER,2023,train,1,0,,3,4,outer,2,0.0,,,,
+2023_Belgian Grand Prix,ZHO,2023,train,13,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,ALB,2023,train,7,3,,3,4,outer,2,3.0,,,,
+2023_Italian Grand Prix,ALO,2023,train,9,3,,3,4,outer,2,3.0,,,,
+2023_Italian Grand Prix,BOT,2023,train,10,3,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,GAS,2023,train,15,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,HAM,2023,train,6,3,,3,4,outer,2,3.0,,,,
+2023_Italian Grand Prix,HUL,2023,train,17,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,LAW,2023,train,11,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,LEC,2023,train,4,3,,2,4,outer,2,2.0,,,,
+2023_Italian Grand Prix,MAG,2023,train,18,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,NOR,2023,train,8,3,,3,4,outer,2,3.0,,,,
+2023_Italian Grand Prix,OCO,2023,train,19,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,PER,2023,train,2,1,,3,4,outer,2,3.0,,,,
+2023_Italian Grand Prix,PIA,2023,train,12,4,,3,4,outer,2,3.0,,,,
+2023_Italian Grand Prix,RUS,2023,train,5,3,,3,4,outer,2,3.0,,,,
+2023_Italian Grand Prix,SAI,2023,train,3,2,,0,4,outer,2,1.0,,,,
+2023_Italian Grand Prix,SAR,2023,train,13,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,STR,2023,train,16,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,TSU,2023,train,20,4,,4,4,outer,2,4.0,,,,
+2023_Italian Grand Prix,VER,2023,train,1,0,,1,4,outer,2,0.0,,,,
+2023_Italian Grand Prix,ZHO,2023,train,14,4,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,ALB,2023,train,19,4,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,ALO,2023,train,3,2,,3,4,outer,2,3.0,,,,
+2023_São Paulo Grand Prix,BOT,2023,train,16,4,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,GAS,2023,train,7,3,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,HAM,2023,train,8,3,,3,4,outer,2,3.0,,,,
+2023_São Paulo Grand Prix,HUL,2023,train,12,4,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,LEC,2023,train,20,4,,1,4,outer,2,1.0,,,,
+2023_São Paulo Grand Prix,MAG,2023,train,18,4,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,NOR,2023,train,2,1,,3,4,outer,2,3.0,,,,
+2023_São Paulo Grand Prix,OCO,2023,train,10,3,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,PER,2023,train,4,3,,3,4,outer,2,3.0,,,,
+2023_São Paulo Grand Prix,PIA,2023,train,14,4,,3,4,outer,2,3.0,,,,
+2023_São Paulo Grand Prix,RIC,2023,train,13,4,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,RUS,2023,train,15,4,,3,4,outer,2,3.0,,,,
+2023_São Paulo Grand Prix,SAI,2023,train,6,3,,3,4,outer,2,3.0,,,,
+2023_São Paulo Grand Prix,SAR,2023,train,11,4,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,STR,2023,train,5,3,,2,4,outer,2,2.0,,,,
+2023_São Paulo Grand Prix,TSU,2023,train,9,3,,4,4,outer,2,4.0,,,,
+2023_São Paulo Grand Prix,VER,2023,train,1,0,,0,4,outer,2,0.0,,,,
+2023_São Paulo Grand Prix,ZHO,2023,train,17,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,ALB,2023,train,14,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,ALO,2023,train,7,3,,3,4,outer,2,3.0,,,,
+2023_Abu Dhabi Grand Prix,BOT,2023,train,19,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,GAS,2023,train,13,4,,3,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,HAM,2023,train,9,3,,4,4,outer,2,3.0,,,,
+2023_Abu Dhabi Grand Prix,HUL,2023,train,15,4,,3,4,outer,2,3.0,,,,
+2023_Abu Dhabi Grand Prix,LEC,2023,train,2,1,,1,4,outer,2,1.0,,,,
+2023_Abu Dhabi Grand Prix,MAG,2023,train,20,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,NOR,2023,train,5,3,,3,4,outer,2,3.0,,,,
+2023_Abu Dhabi Grand Prix,OCO,2023,train,12,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,PER,2023,train,4,3,,3,4,outer,2,3.0,,,,
+2023_Abu Dhabi Grand Prix,PIA,2023,train,6,3,,2,4,outer,2,2.0,,,,
+2023_Abu Dhabi Grand Prix,RIC,2023,train,11,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,RUS,2023,train,3,2,,3,4,outer,2,3.0,,,,
+2023_Abu Dhabi Grand Prix,SAI,2023,train,18,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,SAR,2023,train,16,4,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,STR,2023,train,10,3,,4,4,outer,2,4.0,,,,
+2023_Abu Dhabi Grand Prix,TSU,2023,train,8,3,,3,4,outer,2,3.0,,,,
+2023_Abu Dhabi Grand Prix,VER,2023,train,1,0,,0,4,outer,2,0.0,,,,
+2023_Abu Dhabi Grand Prix,ZHO,2023,train,17,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,ALB,2024,train,20,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,ALO,2024,train,6,3,,3,4,outer,2,3.0,,,,
+2024_Japanese Grand Prix,BOT,2024,train,14,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,GAS,2024,train,16,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,HAM,2024,train,9,3,,3,4,outer,2,3.0,,,,
+2024_Japanese Grand Prix,HUL,2024,train,11,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,LEC,2024,train,4,3,,3,4,outer,2,3.0,,,,
+2024_Japanese Grand Prix,MAG,2024,train,13,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,NOR,2024,train,5,3,,2,4,outer,2,3.0,,,,
+2024_Japanese Grand Prix,OCO,2024,train,15,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,PER,2024,train,2,1,,1,4,outer,2,1.0,,,,
+2024_Japanese Grand Prix,PIA,2024,train,8,3,,3,4,outer,2,3.0,,,,
+2024_Japanese Grand Prix,RIC,2024,train,19,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,RUS,2024,train,7,3,,3,4,outer,2,3.0,,,,
+2024_Japanese Grand Prix,SAI,2024,train,3,2,,3,4,outer,2,2.0,,,,
+2024_Japanese Grand Prix,SAR,2024,train,17,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,STR,2024,train,12,4,,4,4,outer,2,4.0,,,,
+2024_Japanese Grand Prix,TSU,2024,train,10,3,,3,4,outer,2,3.0,,,,
+2024_Japanese Grand Prix,VER,2024,train,1,0,,0,4,outer,2,0.0,,,,
+2024_Japanese Grand Prix,ZHO,2024,train,18,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,ALB,2024,train,12,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,ALO,2024,train,7,3,,2,4,outer,2,3.0,,,,
+2024_Chinese Grand Prix,BOT,2024,train,20,4,,3,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,GAS,2024,train,13,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,HAM,2024,train,9,3,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,HUL,2024,train,10,3,,3,4,outer,2,3.0,,,,
+2024_Chinese Grand Prix,LEC,2024,train,4,3,,3,4,outer,2,3.0,,,,
+2024_Chinese Grand Prix,MAG,2024,train,16,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,NOR,2024,train,2,1,,3,4,outer,2,3.0,,,,
+2024_Chinese Grand Prix,OCO,2024,train,11,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,PER,2024,train,3,2,,1,4,outer,2,1.0,,,,
+2024_Chinese Grand Prix,PIA,2024,train,8,3,,3,4,outer,2,3.0,,,,
+2024_Chinese Grand Prix,RIC,2024,train,18,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,RUS,2024,train,6,3,,3,4,outer,2,3.0,,,,
+2024_Chinese Grand Prix,SAI,2024,train,5,3,,3,4,outer,2,2.0,,,,
+2024_Chinese Grand Prix,SAR,2024,train,17,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,STR,2024,train,15,4,,4,4,outer,2,3.0,,,,
+2024_Chinese Grand Prix,TSU,2024,train,19,4,,4,4,outer,2,4.0,,,,
+2024_Chinese Grand Prix,VER,2024,train,1,0,,0,4,outer,2,0.0,,,,
+2024_Chinese Grand Prix,ZHO,2024,train,14,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,ALB,2024,train,7,3,,3,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,ALO,2024,train,6,3,,3,4,outer,2,3.0,,,,
+2024_Azerbaijan Grand Prix,BEA,2024,train,10,3,,3,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,BOT,2024,train,16,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,COL,2024,train,8,3,,3,4,outer,2,3.0,,,,
+2024_Azerbaijan Grand Prix,GAS,2024,train,12,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,HAM,2024,train,9,3,,4,4,outer,2,3.0,,,,
+2024_Azerbaijan Grand Prix,HUL,2024,train,11,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,LEC,2024,train,2,1,,0,4,outer,2,0.0,,,,
+2024_Azerbaijan Grand Prix,NOR,2024,train,4,3,,4,4,outer,2,3.0,,,,
+2024_Azerbaijan Grand Prix,OCO,2024,train,15,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,PER,2024,train,17,4,,3,4,outer,2,3.0,,,,
+2024_Azerbaijan Grand Prix,PIA,2024,train,1,0,,1,4,outer,2,1.0,,,,
+2024_Azerbaijan Grand Prix,RIC,2024,train,13,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,RUS,2024,train,3,2,,3,4,outer,2,3.0,,,,
+2024_Azerbaijan Grand Prix,SAI,2024,train,18,4,,2,4,outer,2,2.0,,,,
+2024_Azerbaijan Grand Prix,STR,2024,train,19,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,TSU,2024,train,20,4,,4,4,outer,2,4.0,,,,
+2024_Azerbaijan Grand Prix,VER,2024,train,5,3,,3,4,outer,2,3.0,,,,
+2024_Azerbaijan Grand Prix,ZHO,2024,train,14,4,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,ALB,2024,train,16,4,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,ALO,2024,train,13,4,,3,4,outer,2,3.0,,,,
+2024_United States Grand Prix,BOT,2024,train,17,4,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,COL,2024,train,10,3,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,GAS,2024,train,12,4,,3,4,outer,2,3.0,,,,
+2024_United States Grand Prix,HAM,2024,train,20,4,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,HUL,2024,train,8,3,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,LAW,2024,train,9,3,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,LEC,2024,train,1,0,,3,4,outer,2,3.0,,,,
+2024_United States Grand Prix,MAG,2024,train,11,4,,3,4,outer,2,3.0,,,,
+2024_United States Grand Prix,NOR,2024,train,4,3,,0,4,outer,2,0.0,,,,
+2024_United States Grand Prix,OCO,2024,train,18,4,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,PER,2024,train,7,3,,3,4,outer,2,3.0,,,,
+2024_United States Grand Prix,PIA,2024,train,5,3,,3,4,outer,2,2.0,,,,
+2024_United States Grand Prix,RUS,2024,train,6,3,,4,4,outer,2,3.0,,,,
+2024_United States Grand Prix,SAI,2024,train,2,1,,2,4,outer,2,3.0,,,,
+2024_United States Grand Prix,STR,2024,train,15,4,,4,4,outer,2,4.0,,,,
+2024_United States Grand Prix,TSU,2024,train,14,4,,3,4,outer,2,4.0,,,,
+2024_United States Grand Prix,VER,2024,train,3,2,,1,4,outer,2,1.0,,,,
+2024_United States Grand Prix,ZHO,2024,train,19,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,ALB,2024,train,15,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,ALO,2024,train,7,3,,3,4,outer,2,3.0,,,,
+2024_Qatar Grand Prix,BOT,2024,train,11,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,COL,2024,train,19,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,GAS,2024,train,5,3,,4,4,outer,2,3.0,,,,
+2024_Qatar Grand Prix,HAM,2024,train,12,4,,3,4,outer,2,3.0,,,,
+2024_Qatar Grand Prix,HUL,2024,train,16,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,LAW,2024,train,14,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,LEC,2024,train,2,1,,3,4,outer,2,3.0,,,,
+2024_Qatar Grand Prix,MAG,2024,train,9,3,,3,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,NOR,2024,train,10,3,,2,4,outer,2,2.0,,,,
+2024_Qatar Grand Prix,OCO,2024,train,20,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,PER,2024,train,17,4,,3,4,outer,2,3.0,,,,
+2024_Qatar Grand Prix,PIA,2024,train,3,2,,3,4,outer,2,3.0,,,,
+2024_Qatar Grand Prix,RUS,2024,train,4,3,,0,4,outer,2,0.0,,,,
+2024_Qatar Grand Prix,SAI,2024,train,6,3,,3,4,outer,2,3.0,,,,
+2024_Qatar Grand Prix,STR,2024,train,18,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,TSU,2024,train,13,4,,4,4,outer,2,4.0,,,,
+2024_Qatar Grand Prix,VER,2024,train,1,0,,1,4,outer,2,1.0,,,,
+2024_Qatar Grand Prix,ZHO,2024,train,8,3,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,ALB,2025,train,9,3,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,ALO,2025,train,11,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,ANT,2025,train,6,3,,3,4,outer,2,3.0,,,,
+2025_Saudi Arabian Grand Prix,BEA,2025,train,13,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,BOR,2025,train,18,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,DOO,2025,train,17,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,GAS,2025,train,20,4,,3,4,outer,2,3.0,,,,
+2025_Saudi Arabian Grand Prix,HAD,2025,train,10,3,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,HAM,2025,train,7,3,,3,4,outer,2,3.0,,,,
+2025_Saudi Arabian Grand Prix,HUL,2025,train,15,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,LAW,2025,train,12,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,LEC,2025,train,3,2,,3,4,outer,2,3.0,,,,
+2025_Saudi Arabian Grand Prix,NOR,2025,train,4,3,,3,4,outer,2,3.0,,,,
+2025_Saudi Arabian Grand Prix,OCO,2025,train,14,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,PIA,2025,train,1,0,,1,4,outer,2,1.0,,,,
+2025_Saudi Arabian Grand Prix,RUS,2025,train,5,3,,2,4,outer,2,2.0,,,,
+2025_Saudi Arabian Grand Prix,SAI,2025,train,8,3,,3,4,outer,2,3.0,,,,
+2025_Saudi Arabian Grand Prix,STR,2025,train,16,4,,4,4,outer,2,4.0,,,,
+2025_Saudi Arabian Grand Prix,TSU,2025,train,19,4,,3,4,outer,2,3.0,,,,
+2025_Saudi Arabian Grand Prix,VER,2025,train,2,1,,0,4,outer,2,0.0,,,,
+2025_Italian Grand Prix,ALB,2025,train,7,3,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,ALO,2025,train,19,4,,3,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,ANT,2025,train,9,3,,3,4,outer,2,3.0,,,,
+2025_Italian Grand Prix,BEA,2025,train,12,4,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,BOR,2025,train,8,3,,3,4,outer,2,3.0,,,,
+2025_Italian Grand Prix,COL,2025,train,17,4,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,GAS,2025,train,16,4,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,HAD,2025,train,10,3,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,HAM,2025,train,6,3,,3,4,outer,2,3.0,,,,
+2025_Italian Grand Prix,HUL,2025,train,20,4,,4,4,outer,2,3.0,,,,
+2025_Italian Grand Prix,LAW,2025,train,14,4,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,LEC,2025,train,4,3,,3,4,outer,2,3.0,,,,
+2025_Italian Grand Prix,NOR,2025,train,2,1,,1,4,outer,2,0.0,,,,
+2025_Italian Grand Prix,OCO,2025,train,15,4,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,PIA,2025,train,3,2,,2,4,outer,2,1.0,,,,
+2025_Italian Grand Prix,RUS,2025,train,5,3,,3,4,outer,2,3.0,,,,
+2025_Italian Grand Prix,SAI,2025,train,11,4,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,STR,2025,train,18,4,,4,4,outer,2,4.0,,,,
+2025_Italian Grand Prix,TSU,2025,train,13,4,,3,4,outer,2,3.0,,,,
+2025_Italian Grand Prix,VER,2025,train,1,0,,0,4,outer,2,2.0,,,,
+2022_Azerbaijan Grand Prix,ALB,2022,train,12,4,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,ALO,2022,train,7,3,3.0,3,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,BOT,2022,train,11,4,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,GAS,2022,train,5,3,3.0,3,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,HAM,2022,train,4,3,3.0,3,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,LAT,2022,train,15,4,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,LEC,2022,train,19,4,0.0,0,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,MAG,2022,train,17,4,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,MSC,2022,train,14,4,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,NOR,2022,train,9,3,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,OCO,2022,train,10,3,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,PER,2022,train,2,1,1.0,1,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,RIC,2022,train,8,3,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,RUS,2022,train,3,2,3.0,3,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,SAI,2022,train,20,4,3.0,3,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,STR,2022,train,16,4,4.0,4,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,TSU,2022,train,13,4,3.0,3,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,VER,2022,train,1,0,2.0,2,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,VET,2022,train,6,3,3.0,3,4,outer,3,,,,,
+2022_Azerbaijan Grand Prix,ZHO,2022,train,18,4,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,ALB,2022,train,13,4,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,ALO,2022,train,9,3,2.0,1,4,outer,3,,,,,
+2022_Canadian Grand Prix,BOT,2022,train,7,3,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,GAS,2022,train,14,4,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,HAM,2022,train,3,2,3.0,3,4,outer,3,,,,,
+2022_Canadian Grand Prix,LAT,2022,train,16,4,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,LEC,2022,train,5,3,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,MAG,2022,train,17,4,3.0,3,4,outer,3,,,,,
+2022_Canadian Grand Prix,MSC,2022,train,19,4,3.0,3,4,outer,3,,,,,
+2022_Canadian Grand Prix,NOR,2022,train,15,4,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,OCO,2022,train,6,3,3.0,3,4,outer,3,,,,,
+2022_Canadian Grand Prix,PER,2022,train,20,4,3.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,RIC,2022,train,11,4,3.0,3,4,outer,3,,,,,
+2022_Canadian Grand Prix,RUS,2022,train,4,3,3.0,3,4,outer,3,,,,,
+2022_Canadian Grand Prix,SAI,2022,train,2,1,1.0,2,4,outer,3,,,,,
+2022_Canadian Grand Prix,STR,2022,train,10,3,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,TSU,2022,train,18,4,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,VER,2022,train,1,0,0.0,0,4,outer,3,,,,,
+2022_Canadian Grand Prix,VET,2022,train,12,4,4.0,4,4,outer,3,,,,,
+2022_Canadian Grand Prix,ZHO,2022,train,8,3,4.0,3,4,outer,3,,,,,
+2022_Italian Grand Prix,ALO,2022,train,19,4,3.0,3,4,outer,3,,,,,
+2022_Italian Grand Prix,BOT,2022,train,13,4,4.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,DEV,2022,train,9,3,4.0,3,4,outer,3,,,,,
+2022_Italian Grand Prix,GAS,2022,train,8,3,3.0,3,4,outer,3,,,,,
+2022_Italian Grand Prix,HAM,2022,train,5,3,3.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,LAT,2022,train,15,4,4.0,3,4,outer,3,,,,,
+2022_Italian Grand Prix,LEC,2022,train,2,1,0.0,0,4,outer,3,,,,,
+2022_Italian Grand Prix,MAG,2022,train,16,4,4.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,MSC,2022,train,12,4,4.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,NOR,2022,train,7,3,3.0,2,4,outer,3,,,,,
+2022_Italian Grand Prix,OCO,2022,train,11,4,4.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,PER,2022,train,6,3,3.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,RIC,2022,train,17,4,3.0,3,4,outer,3,,,,,
+2022_Italian Grand Prix,RUS,2022,train,3,2,1.0,1,4,outer,3,,,,,
+2022_Italian Grand Prix,SAI,2022,train,4,3,3.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,STR,2022,train,18,4,4.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,TSU,2022,train,14,4,4.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,VER,2022,train,1,0,2.0,3,4,outer,3,,,,,
+2022_Italian Grand Prix,VET,2022,train,20,4,4.0,4,4,outer,3,,,,,
+2022_Italian Grand Prix,ZHO,2022,train,10,3,4.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,ALB,2022,train,17,4,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,ALO,2022,train,18,4,3.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,BOT,2022,train,11,4,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,GAS,2022,train,10,3,3.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,HAM,2022,train,9,3,2.0,2,4,outer,3,,,,,
+2022_Singapore Grand Prix,LAT,2022,train,19,4,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,LEC,2022,train,2,1,0.0,0,4,outer,3,,,,,
+2022_Singapore Grand Prix,MAG,2022,train,12,4,3.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,MSC,2022,train,13,4,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,NOR,2022,train,4,3,3.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,OCO,2022,train,16,4,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,PER,2022,train,1,0,1.0,1,4,outer,3,,,,,
+2022_Singapore Grand Prix,RIC,2022,train,5,3,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,RUS,2022,train,14,4,3.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,SAI,2022,train,3,2,3.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,STR,2022,train,6,3,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,TSU,2022,train,15,4,4.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,VER,2022,train,7,3,3.0,3,4,outer,3,,,,,
+2022_Singapore Grand Prix,VET,2022,train,8,3,4.0,4,4,outer,3,,,,,
+2022_Singapore Grand Prix,ZHO,2022,train,20,4,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,ALB,2023,train,19,4,3.0,3,4,outer,3,,,,,
+2023_Australian Grand Prix,ALO,2023,train,3,2,1.0,3,4,outer,3,,,,,
+2023_Australian Grand Prix,BOT,2023,train,11,4,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,DEV,2023,train,15,4,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,GAS,2023,train,13,4,3.0,3,4,outer,3,,,,,
+2023_Australian Grand Prix,HAM,2023,train,2,1,3.0,2,4,outer,3,,,,,
+2023_Australian Grand Prix,HUL,2023,train,7,3,4.0,3,4,outer,3,,,,,
+2023_Australian Grand Prix,LEC,2023,train,20,4,3.0,3,4,outer,3,,,,,
+2023_Australian Grand Prix,MAG,2023,train,17,4,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,NOR,2023,train,6,3,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,OCO,2023,train,14,4,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,PER,2023,train,5,3,3.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,PIA,2023,train,8,3,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,RUS,2023,train,18,4,2.0,1,4,outer,3,,,,,
+2023_Australian Grand Prix,SAI,2023,train,12,4,3.0,3,4,outer,3,,,,,
+2023_Australian Grand Prix,SAR,2023,train,16,4,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,STR,2023,train,4,3,3.0,3,4,outer,3,,,,,
+2023_Australian Grand Prix,TSU,2023,train,10,3,4.0,4,4,outer,3,,,,,
+2023_Australian Grand Prix,VER,2023,train,1,0,0.0,0,4,outer,3,,,,,
+2023_Australian Grand Prix,ZHO,2023,train,9,3,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,ALB,2023,train,8,3,3.0,3,4,outer,3,,,,,
+2023_British Grand Prix,ALO,2023,train,7,3,3.0,3,4,outer,3,,,,,
+2023_British Grand Prix,BOT,2023,train,12,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,DEV,2023,train,17,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,GAS,2023,train,18,4,4.0,3,4,outer,3,,,,,
+2023_British Grand Prix,HAM,2023,train,3,2,3.0,3,4,outer,3,,,,,
+2023_British Grand Prix,HUL,2023,train,13,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,LEC,2023,train,9,3,3.0,3,4,outer,3,,,,,
+2023_British Grand Prix,MAG,2023,train,19,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,NOR,2023,train,2,1,1.0,1,4,outer,3,,,,,
+2023_British Grand Prix,OCO,2023,train,20,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,PER,2023,train,6,3,3.0,4,4,outer,3,,,,,
+2023_British Grand Prix,PIA,2023,train,4,3,2.0,2,4,outer,3,,,,,
+2023_British Grand Prix,RUS,2023,train,5,3,3.0,3,4,outer,3,,,,,
+2023_British Grand Prix,SAI,2023,train,10,3,3.0,3,4,outer,3,,,,,
+2023_British Grand Prix,SAR,2023,train,11,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,STR,2023,train,14,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,TSU,2023,train,16,4,4.0,4,4,outer,3,,,,,
+2023_British Grand Prix,VER,2023,train,1,0,0.0,0,4,outer,3,,,,,
+2023_British Grand Prix,ZHO,2023,train,15,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,ALB,2023,train,16,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,ALO,2023,train,8,3,3.0,3,4,outer,3,,,,,
+2023_Japanese Grand Prix,BOT,2023,train,20,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,GAS,2023,train,10,3,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,HAM,2023,train,5,3,3.0,3,4,outer,3,,,,,
+2023_Japanese Grand Prix,HUL,2023,train,14,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,LAW,2023,train,11,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,LEC,2023,train,4,3,3.0,3,4,outer,3,,,,,
+2023_Japanese Grand Prix,MAG,2023,train,15,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,NOR,2023,train,2,1,1.0,2,4,outer,3,,,,,
+2023_Japanese Grand Prix,OCO,2023,train,9,3,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,PER,2023,train,19,4,3.0,3,4,outer,3,,,,,
+2023_Japanese Grand Prix,PIA,2023,train,3,2,2.0,1,4,outer,3,,,,,
+2023_Japanese Grand Prix,RUS,2023,train,7,3,3.0,3,4,outer,3,,,,,
+2023_Japanese Grand Prix,SAI,2023,train,6,3,3.0,3,4,outer,3,,,,,
+2023_Japanese Grand Prix,SAR,2023,train,17,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,STR,2023,train,18,4,4.0,4,4,outer,3,,,,,
+2023_Japanese Grand Prix,TSU,2023,train,12,4,3.0,3,4,outer,3,,,,,
+2023_Japanese Grand Prix,VER,2023,train,1,0,0.0,0,4,outer,3,,,,,
+2023_Japanese Grand Prix,ZHO,2023,train,13,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,ALB,2023,train,13,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,ALO,2023,train,6,3,3.0,3,4,outer,3,,,,,
+2023_Qatar Grand Prix,BOT,2023,train,8,3,4.0,3,4,outer,3,,,,,
+2023_Qatar Grand Prix,GAS,2023,train,12,4,3.0,3,4,outer,3,,,,,
+2023_Qatar Grand Prix,HAM,2023,train,19,4,1.0,2,4,outer,3,,,,,
+2023_Qatar Grand Prix,HUL,2023,train,16,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,LAW,2023,train,17,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,LEC,2023,train,5,3,3.0,3,4,outer,3,,,,,
+2023_Qatar Grand Prix,MAG,2023,train,14,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,NOR,2023,train,3,2,3.0,3,4,outer,3,,,,,
+2023_Qatar Grand Prix,OCO,2023,train,7,3,4.0,3,4,outer,3,,,,,
+2023_Qatar Grand Prix,PER,2023,train,10,3,3.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,PIA,2023,train,2,1,3.0,3,4,outer,3,,,,,
+2023_Qatar Grand Prix,RUS,2023,train,4,3,2.0,1,4,outer,3,,,,,
+2023_Qatar Grand Prix,SAI,2023,train,20,4,3.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,SAR,2023,train,18,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,STR,2023,train,11,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,TSU,2023,train,15,4,4.0,4,4,outer,3,,,,,
+2023_Qatar Grand Prix,VER,2023,train,1,0,0.0,0,4,outer,3,,,,,
+2023_Qatar Grand Prix,ZHO,2023,train,9,3,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,ALB,2023,train,9,3,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,ALO,2023,train,16,4,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,BOT,2023,train,12,4,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,GAS,2023,train,6,3,3.0,3,4,outer,3,,,,,
+2023_United States Grand Prix,HAM,2023,train,19,4,3.0,2,4,outer,3,,,,,
+2023_United States Grand Prix,HUL,2023,train,11,4,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,LEC,2023,train,20,4,0.0,0,4,outer,3,,,,,
+2023_United States Grand Prix,MAG,2023,train,14,4,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,NOR,2023,train,2,1,2.0,1,4,outer,3,,,,,
+2023_United States Grand Prix,OCO,2023,train,18,4,3.0,3,4,outer,3,,,,,
+2023_United States Grand Prix,PER,2023,train,4,3,3.0,3,4,outer,3,,,,,
+2023_United States Grand Prix,PIA,2023,train,17,4,3.0,3,4,outer,3,,,,,
+2023_United States Grand Prix,RIC,2023,train,15,4,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,RUS,2023,train,5,3,3.0,3,4,outer,3,,,,,
+2023_United States Grand Prix,SAI,2023,train,3,2,1.0,3,4,outer,3,,,,,
+2023_United States Grand Prix,SAR,2023,train,10,3,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,STR,2023,train,7,3,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,TSU,2023,train,8,3,4.0,4,4,outer,3,,,,,
+2023_United States Grand Prix,VER,2023,train,1,0,3.0,3,4,outer,3,,,,,
+2023_United States Grand Prix,ZHO,2023,train,13,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,ALB,2024,train,15,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,ALO,2024,train,9,3,3.0,3,4,outer,3,,,,,
+2024_Bahrain Grand Prix,BOT,2024,train,19,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,GAS,2024,train,18,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,HAM,2024,train,7,3,3.0,3,4,outer,3,,,,,
+2024_Bahrain Grand Prix,HUL,2024,train,16,4,3.0,3,4,outer,3,,,,,
+2024_Bahrain Grand Prix,LEC,2024,train,4,3,1.0,1,4,outer,3,,,,,
+2024_Bahrain Grand Prix,MAG,2024,train,12,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,NOR,2024,train,6,3,3.0,3,4,outer,3,,,,,
+2024_Bahrain Grand Prix,OCO,2024,train,17,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,PER,2024,train,2,1,3.0,3,4,outer,3,,,,,
+2024_Bahrain Grand Prix,PIA,2024,train,8,3,3.0,3,4,outer,3,,,,,
+2024_Bahrain Grand Prix,RIC,2024,train,13,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,RUS,2024,train,5,3,2.0,2,4,outer,3,,,,,
+2024_Bahrain Grand Prix,SAI,2024,train,3,2,3.0,3,4,outer,3,,,,,
+2024_Bahrain Grand Prix,SAR,2024,train,20,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,STR,2024,train,10,3,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,TSU,2024,train,14,4,4.0,4,4,outer,3,,,,,
+2024_Bahrain Grand Prix,VER,2024,train,1,0,0.0,0,4,outer,3,,,,,
+2024_Bahrain Grand Prix,ZHO,2024,train,11,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,ALB,2024,train,11,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,ALO,2024,train,5,3,3.0,3,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,BEA,2024,train,7,3,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,BOT,2024,train,17,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,GAS,2024,train,20,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,HAM,2024,train,9,3,3.0,3,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,HUL,2024,train,10,3,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,LEC,2024,train,3,2,2.0,1,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,MAG,2024,train,12,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,NOR,2024,train,8,3,3.0,3,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,OCO,2024,train,13,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,PER,2024,train,2,1,1.0,2,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,PIA,2024,train,4,3,3.0,3,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,RIC,2024,train,16,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,RUS,2024,train,6,3,3.0,3,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,SAR,2024,train,14,4,4.0,4,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,STR,2024,train,19,4,3.0,3,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,TSU,2024,train,15,4,3.0,3,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,VER,2024,train,1,0,0.0,0,4,outer,3,,,,,
+2024_Saudi Arabian Grand Prix,ZHO,2024,train,18,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,ALB,2024,train,14,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,ALO,2024,train,10,3,3.0,3,4,outer,3,,,,,
+2024_Dutch Grand Prix,BOT,2024,train,19,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,GAS,2024,train,9,3,4.0,3,4,outer,3,,,,,
+2024_Dutch Grand Prix,HAM,2024,train,8,3,3.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,HUL,2024,train,11,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,LEC,2024,train,3,2,3.0,3,4,outer,3,,,,,
+2024_Dutch Grand Prix,MAG,2024,train,18,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,NOR,2024,train,1,0,0.0,0,4,outer,3,,,,,
+2024_Dutch Grand Prix,OCO,2024,train,15,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,PER,2024,train,6,3,3.0,3,4,outer,3,,,,,
+2024_Dutch Grand Prix,PIA,2024,train,4,3,1.0,2,4,outer,3,,,,,
+2024_Dutch Grand Prix,RIC,2024,train,12,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,RUS,2024,train,7,3,3.0,3,4,outer,3,,,,,
+2024_Dutch Grand Prix,SAI,2024,train,5,3,3.0,3,4,outer,3,,,,,
+2024_Dutch Grand Prix,SAR,2024,train,16,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,STR,2024,train,13,4,3.0,3,4,outer,3,,,,,
+2024_Dutch Grand Prix,TSU,2024,train,17,4,4.0,4,4,outer,3,,,,,
+2024_Dutch Grand Prix,VER,2024,train,2,1,2.0,1,4,outer,3,,,,,
+2024_Dutch Grand Prix,ZHO,2024,train,20,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,ALB,2024,train,19,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,ALO,2024,train,11,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,BOT,2024,train,18,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,COL,2024,train,14,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,GAS,2024,train,20,4,3.0,2,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,HAM,2024,train,2,1,4.0,3,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,HUL,2024,train,8,3,3.0,3,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,LAW,2024,train,16,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,LEC,2024,train,4,3,2.0,3,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,MAG,2024,train,12,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,NOR,2024,train,6,3,3.0,3,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,OCO,2024,train,17,4,3.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,PER,2024,train,10,3,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,PIA,2024,train,7,3,3.0,3,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,RUS,2024,train,1,0,0.0,0,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,SAI,2024,train,3,2,1.0,1,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,STR,2024,train,15,4,4.0,4,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,TSU,2024,train,9,3,3.0,3,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,VER,2024,train,5,3,3.0,3,4,outer,3,,,,,
+2024_Las Vegas Grand Prix,ZHO,2024,train,13,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,ALB,2025,train,11,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,ALO,2025,train,14,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,ANT,2025,train,2,1,2.0,1,4,outer,3,,,,,
+2025_São Paulo Grand Prix,BEA,2025,train,6,3,4.0,3,4,outer,3,,,,,
+2025_São Paulo Grand Prix,BOR,2025,train,20,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,COL,2025,train,15,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,GAS,2025,train,10,3,4.0,3,4,outer,3,,,,,
+2025_São Paulo Grand Prix,HAD,2025,train,8,3,3.0,3,4,outer,3,,,,,
+2025_São Paulo Grand Prix,HAM,2025,train,18,4,3.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,HUL,2025,train,9,3,3.0,3,4,outer,3,,,,,
+2025_São Paulo Grand Prix,LAW,2025,train,7,3,3.0,3,4,outer,3,,,,,
+2025_São Paulo Grand Prix,LEC,2025,train,19,4,3.0,2,4,outer,3,,,,,
+2025_São Paulo Grand Prix,NOR,2025,train,1,0,0.0,0,4,outer,3,,,,,
+2025_São Paulo Grand Prix,OCO,2025,train,12,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,PIA,2025,train,5,3,1.0,3,4,outer,3,,,,,
+2025_São Paulo Grand Prix,RUS,2025,train,4,3,3.0,3,4,outer,3,,,,,
+2025_São Paulo Grand Prix,SAI,2025,train,13,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,STR,2025,train,16,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,TSU,2025,train,17,4,4.0,4,4,outer,3,,,,,
+2025_São Paulo Grand Prix,VER,2025,train,3,2,3.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,ALB,2025,train,16,4,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,ALO,2025,train,11,4,3.0,3,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,ANT,2025,train,3,2,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,BEA,2025,train,10,3,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,BOR,2025,train,17,4,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,COL,2025,train,15,4,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,GAS,2025,train,13,4,3.0,3,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,HAD,2025,train,6,3,3.0,3,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,HAM,2025,train,8,3,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,HUL,2025,train,7,3,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,LAW,2025,train,14,4,3.0,3,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,LEC,2025,train,4,3,3.0,3,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,NOR,2025,train,19,4,0.0,0,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,OCO,2025,train,9,3,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,PIA,2025,train,20,4,1.0,3,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,RUS,2025,train,2,1,3.0,3,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,SAI,2025,train,5,3,3.0,2,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,STR,2025,train,18,4,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,TSU,2025,train,12,4,4.0,4,4,outer,3,,,,,
+2025_Las Vegas Grand Prix,VER,2025,train,1,0,2.0,1,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,ALB,2025,train,16,4,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,ALO,2025,train,6,3,3.0,3,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,ANT,2025,train,15,4,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,BEA,2025,train,12,4,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,BOR,2025,train,11,4,3.0,3,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,COL,2025,train,20,4,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,GAS,2025,train,19,4,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,HAD,2025,train,17,4,3.0,3,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,HAM,2025,train,8,3,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,HUL,2025,train,9,3,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,LAW,2025,train,18,4,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,LEC,2025,train,4,3,3.0,3,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,NOR,2025,train,3,2,1.0,1,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,OCO,2025,train,7,3,3.0,3,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,PIA,2025,train,2,1,2.0,2,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,RUS,2025,train,5,3,3.0,3,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,SAI,2025,train,13,4,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,STR,2025,train,10,3,4.0,4,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,TSU,2025,train,14,4,3.0,3,4,outer,3,,,,,
+2025_Abu Dhabi Grand Prix,VER,2025,train,1,0,0.0,0,4,outer,3,,,,,
+2022_Australian Grand Prix,ALB,2022,train,10,3,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,ALO,2022,train,17,4,,3,4,outer,4,,3.0,,,
+2022_Australian Grand Prix,BOT,2022,train,8,3,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,GAS,2022,train,9,3,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,HAM,2022,train,4,3,,3,4,outer,4,,3.0,,,
+2022_Australian Grand Prix,LAT,2022,train,16,4,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,LEC,2022,train,1,0,,0,4,outer,4,,0.0,,,
+2022_Australian Grand Prix,MAG,2022,train,14,4,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,MSC,2022,train,13,4,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,NOR,2022,train,5,3,,3,4,outer,4,,3.0,,,
+2022_Australian Grand Prix,OCO,2022,train,7,3,,3,4,outer,4,,3.0,,,
+2022_Australian Grand Prix,PER,2022,train,2,1,,2,4,outer,4,,3.0,,,
+2022_Australian Grand Prix,RIC,2022,train,6,3,,3,4,outer,4,,3.0,,,
+2022_Australian Grand Prix,RUS,2022,train,3,2,,3,4,outer,4,,3.0,,,
+2022_Australian Grand Prix,SAI,2022,train,20,4,,3,4,outer,4,,2.0,,,
+2022_Australian Grand Prix,STR,2022,train,12,4,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,TSU,2022,train,15,4,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,VER,2022,train,18,4,,1,4,outer,4,,1.0,,,
+2022_Australian Grand Prix,VET,2022,train,19,4,,4,4,outer,4,,4.0,,,
+2022_Australian Grand Prix,ZHO,2022,train,11,4,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,ALB,2022,train,18,4,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,ALO,2022,train,9,3,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,BOT,2022,train,6,3,,3,4,outer,4,,3.0,,,
+2022_Spanish Grand Prix,GAS,2022,train,13,4,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,HAM,2022,train,5,3,,3,4,outer,4,,3.0,,,
+2022_Spanish Grand Prix,LAT,2022,train,16,4,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,LEC,2022,train,20,4,,0,4,outer,4,,0.0,,,
+2022_Spanish Grand Prix,MAG,2022,train,17,4,,3,4,outer,4,,3.0,,,
+2022_Spanish Grand Prix,MSC,2022,train,14,4,,3,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,NOR,2022,train,8,3,,4,4,outer,4,,3.0,,,
+2022_Spanish Grand Prix,OCO,2022,train,7,3,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,PER,2022,train,2,1,,3,4,outer,4,,3.0,,,
+2022_Spanish Grand Prix,RIC,2022,train,12,4,,3,4,outer,4,,3.0,,,
+2022_Spanish Grand Prix,RUS,2022,train,3,2,,3,4,outer,4,,3.0,,,
+2022_Spanish Grand Prix,SAI,2022,train,4,3,,2,4,outer,4,,2.0,,,
+2022_Spanish Grand Prix,STR,2022,train,15,4,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,TSU,2022,train,10,3,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,VER,2022,train,1,0,,1,4,outer,4,,1.0,,,
+2022_Spanish Grand Prix,VET,2022,train,11,4,,4,4,outer,4,,4.0,,,
+2022_Spanish Grand Prix,ZHO,2022,train,19,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,ALB,2022,train,17,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,ALO,2022,train,8,3,,3,4,outer,4,,3.0,,,
+2022_Hungarian Grand Prix,BOT,2022,train,20,4,,3,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,GAS,2022,train,12,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,HAM,2022,train,2,1,,3,4,outer,4,,3.0,,,
+2022_Hungarian Grand Prix,LAT,2022,train,18,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,LEC,2022,train,6,3,,2,4,outer,4,,2.0,,,
+2022_Hungarian Grand Prix,MAG,2022,train,16,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,MSC,2022,train,14,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,NOR,2022,train,7,3,,3,4,outer,4,,3.0,,,
+2022_Hungarian Grand Prix,OCO,2022,train,9,3,,3,4,outer,4,,3.0,,,
+2022_Hungarian Grand Prix,PER,2022,train,5,3,,4,4,outer,4,,3.0,,,
+2022_Hungarian Grand Prix,RIC,2022,train,15,4,,3,4,outer,4,,3.0,,,
+2022_Hungarian Grand Prix,RUS,2022,train,3,2,,0,4,outer,4,,0.0,,,
+2022_Hungarian Grand Prix,SAI,2022,train,4,3,,1,4,outer,4,,1.0,,,
+2022_Hungarian Grand Prix,STR,2022,train,11,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,TSU,2022,train,19,4,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,VER,2022,train,1,0,,3,4,outer,4,,3.0,,,
+2022_Hungarian Grand Prix,VET,2022,train,10,3,,4,4,outer,4,,4.0,,,
+2022_Hungarian Grand Prix,ZHO,2022,train,13,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,ALB,2022,train,12,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,ALO,2022,train,6,3,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,BOT,2022,train,19,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,GAS,2022,train,11,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,HAM,2022,train,4,3,,3,4,outer,4,,3.0,,,
+2022_Dutch Grand Prix,LAT,2022,train,18,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,LEC,2022,train,3,2,,1,4,outer,4,,1.0,,,
+2022_Dutch Grand Prix,MAG,2022,train,15,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,MSC,2022,train,13,4,,3,4,outer,4,,3.0,,,
+2022_Dutch Grand Prix,NOR,2022,train,7,3,,3,4,outer,4,,3.0,,,
+2022_Dutch Grand Prix,OCO,2022,train,9,3,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,PER,2022,train,5,3,,3,4,outer,4,,3.0,,,
+2022_Dutch Grand Prix,RIC,2022,train,17,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,RUS,2022,train,2,1,,3,4,outer,4,,3.0,,,
+2022_Dutch Grand Prix,SAI,2022,train,8,3,,2,4,outer,4,,2.0,,,
+2022_Dutch Grand Prix,STR,2022,train,10,3,,3,4,outer,4,,3.0,,,
+2022_Dutch Grand Prix,TSU,2022,train,20,4,,3,4,outer,4,,3.0,,,
+2022_Dutch Grand Prix,VER,2022,train,1,0,,0,4,outer,4,,0.0,,,
+2022_Dutch Grand Prix,VET,2022,train,14,4,,4,4,outer,4,,4.0,,,
+2022_Dutch Grand Prix,ZHO,2022,train,16,4,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,ALB,2023,train,19,4,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,ALO,2023,train,3,2,,1,4,outer,4,,1.0,,,
+2023_Saudi Arabian Grand Prix,BOT,2023,train,18,4,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,DEV,2023,train,14,4,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,GAS,2023,train,9,3,,3,4,outer,4,,3.0,,,
+2023_Saudi Arabian Grand Prix,HAM,2023,train,5,3,,3,4,outer,4,,3.0,,,
+2023_Saudi Arabian Grand Prix,HUL,2023,train,12,4,,3,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,LEC,2023,train,7,3,,4,4,outer,4,,3.0,,,
+2023_Saudi Arabian Grand Prix,MAG,2023,train,10,3,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,NOR,2023,train,17,4,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,OCO,2023,train,8,3,,3,4,outer,4,,3.0,,,
+2023_Saudi Arabian Grand Prix,PER,2023,train,1,0,,0,4,outer,4,,0.0,,,
+2023_Saudi Arabian Grand Prix,PIA,2023,train,15,4,,3,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,RUS,2023,train,4,3,,2,4,outer,4,,2.0,,,
+2023_Saudi Arabian Grand Prix,SAI,2023,train,6,3,,3,4,outer,4,,3.0,,,
+2023_Saudi Arabian Grand Prix,SAR,2023,train,16,4,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,STR,2023,train,20,4,,3,4,outer,4,,3.0,,,
+2023_Saudi Arabian Grand Prix,TSU,2023,train,11,4,,4,4,outer,4,,4.0,,,
+2023_Saudi Arabian Grand Prix,VER,2023,train,2,1,,4,4,outer,4,,3.0,,,
+2023_Saudi Arabian Grand Prix,ZHO,2023,train,13,4,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,ALB,2023,train,7,3,,3,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,ALO,2023,train,2,1,,1,4,outer,4,,1.0,,,
+2023_Canadian Grand Prix,BOT,2023,train,10,3,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,DEV,2023,train,18,4,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,GAS,2023,train,12,4,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,HAM,2023,train,3,2,,2,4,outer,4,,2.0,,,
+2023_Canadian Grand Prix,HUL,2023,train,15,4,,3,4,outer,4,,3.0,,,
+2023_Canadian Grand Prix,LEC,2023,train,4,3,,3,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,MAG,2023,train,17,4,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,NOR,2023,train,13,4,,3,4,outer,4,,3.0,,,
+2023_Canadian Grand Prix,OCO,2023,train,8,3,,3,4,outer,4,,3.0,,,
+2023_Canadian Grand Prix,PER,2023,train,6,3,,4,4,outer,4,,3.0,,,
+2023_Canadian Grand Prix,PIA,2023,train,11,4,,3,4,outer,4,,3.0,,,
+2023_Canadian Grand Prix,RUS,2023,train,19,4,,3,4,outer,4,,3.0,,,
+2023_Canadian Grand Prix,SAI,2023,train,5,3,,4,4,outer,4,,3.0,,,
+2023_Canadian Grand Prix,SAR,2023,train,20,4,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,STR,2023,train,9,3,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,TSU,2023,train,14,4,,4,4,outer,4,,4.0,,,
+2023_Canadian Grand Prix,VER,2023,train,1,0,,0,4,outer,4,,0.0,,,
+2023_Canadian Grand Prix,ZHO,2023,train,16,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,ALB,2023,train,11,4,,3,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,ALO,2023,train,5,3,,3,4,outer,4,,3.0,,,
+2023_Austrian Grand Prix,BOT,2023,train,15,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,DEV,2023,train,17,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,GAS,2023,train,10,3,,3,4,outer,4,,3.0,,,
+2023_Austrian Grand Prix,HAM,2023,train,8,3,,3,4,outer,4,,3.0,,,
+2023_Austrian Grand Prix,HUL,2023,train,20,4,,3,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,LEC,2023,train,2,1,,1,4,outer,4,,1.0,,,
+2023_Austrian Grand Prix,MAG,2023,train,18,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,NOR,2023,train,4,3,,3,4,outer,4,,3.0,,,
+2023_Austrian Grand Prix,OCO,2023,train,14,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,PER,2023,train,3,2,,4,4,outer,4,,3.0,,,
+2023_Austrian Grand Prix,PIA,2023,train,16,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,RUS,2023,train,7,3,,4,4,outer,4,,3.0,,,
+2023_Austrian Grand Prix,SAI,2023,train,6,3,,2,4,outer,4,,2.0,,,
+2023_Austrian Grand Prix,SAR,2023,train,13,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,STR,2023,train,9,3,,3,4,outer,4,,3.0,,,
+2023_Austrian Grand Prix,TSU,2023,train,19,4,,4,4,outer,4,,4.0,,,
+2023_Austrian Grand Prix,VER,2023,train,1,0,,0,4,outer,4,,0.0,,,
+2023_Austrian Grand Prix,ZHO,2023,train,12,4,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,ALB,2023,train,12,4,,3,4,outer,4,,3.0,,,
+2023_Las Vegas Grand Prix,ALO,2023,train,9,3,,3,4,outer,4,,3.0,,,
+2023_Las Vegas Grand Prix,BOT,2023,train,17,4,,3,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,GAS,2023,train,11,4,,3,4,outer,4,,3.0,,,
+2023_Las Vegas Grand Prix,HAM,2023,train,7,3,,3,4,outer,4,,3.0,,,
+2023_Las Vegas Grand Prix,HUL,2023,train,19,4,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,LEC,2023,train,2,1,,0,4,outer,4,,0.0,,,
+2023_Las Vegas Grand Prix,MAG,2023,train,13,4,,3,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,NOR,2023,train,20,4,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,OCO,2023,train,4,3,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,PER,2023,train,3,2,,4,4,outer,4,,3.0,,,
+2023_Las Vegas Grand Prix,PIA,2023,train,10,3,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,RIC,2023,train,14,4,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,RUS,2023,train,8,3,,2,4,outer,4,,3.0,,,
+2023_Las Vegas Grand Prix,SAI,2023,train,6,3,,4,4,outer,4,,2.0,,,
+2023_Las Vegas Grand Prix,SAR,2023,train,16,4,,3,4,outer,4,,3.0,,,
+2023_Las Vegas Grand Prix,STR,2023,train,5,3,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,TSU,2023,train,18,4,,4,4,outer,4,,4.0,,,
+2023_Las Vegas Grand Prix,VER,2023,train,1,0,,1,4,outer,4,,1.0,,,
+2023_Las Vegas Grand Prix,ZHO,2023,train,15,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,ALB,2024,train,20,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,ALO,2024,train,19,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,BOT,2024,train,18,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,GAS,2024,train,16,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,HAM,2024,train,6,3,,3,4,outer,4,,3.0,,,
+2024_Emilia Romagna Grand Prix,HUL,2024,train,11,4,,3,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,LEC,2024,train,3,2,,2,4,outer,4,,2.0,,,
+2024_Emilia Romagna Grand Prix,MAG,2024,train,12,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,NOR,2024,train,2,1,,1,4,outer,4,,1.0,,,
+2024_Emilia Romagna Grand Prix,OCO,2024,train,14,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,PER,2024,train,8,3,,4,4,outer,4,,3.0,,,
+2024_Emilia Romagna Grand Prix,PIA,2024,train,4,3,,3,4,outer,4,,3.0,,,
+2024_Emilia Romagna Grand Prix,RIC,2024,train,13,4,,3,4,outer,4,,3.0,,,
+2024_Emilia Romagna Grand Prix,RUS,2024,train,7,3,,3,4,outer,4,,3.0,,,
+2024_Emilia Romagna Grand Prix,SAI,2024,train,5,3,,3,4,outer,4,,3.0,,,
+2024_Emilia Romagna Grand Prix,SAR,2024,train,17,4,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,STR,2024,train,9,3,,4,4,outer,4,,4.0,,,
+2024_Emilia Romagna Grand Prix,TSU,2024,train,10,3,,3,4,outer,4,,3.0,,,
+2024_Emilia Romagna Grand Prix,VER,2024,train,1,0,,0,4,outer,4,,0.0,,,
+2024_Emilia Romagna Grand Prix,ZHO,2024,train,15,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,ALB,2024,train,12,4,,3,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,ALO,2024,train,8,3,,3,4,outer,4,,3.0,,,
+2024_Belgian Grand Prix,BOT,2024,train,15,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,GAS,2024,train,13,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,HAM,2024,train,1,0,,2,4,outer,4,,3.0,,,
+2024_Belgian Grand Prix,HUL,2024,train,18,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,LEC,2024,train,3,2,,0,4,outer,4,,0.0,,,
+2024_Belgian Grand Prix,MAG,2024,train,14,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,NOR,2024,train,5,3,,3,4,outer,4,,3.0,,,
+2024_Belgian Grand Prix,OCO,2024,train,9,3,,3,4,outer,4,,3.0,,,
+2024_Belgian Grand Prix,PER,2024,train,7,3,,1,4,outer,4,,2.0,,,
+2024_Belgian Grand Prix,PIA,2024,train,2,1,,3,4,outer,4,,3.0,,,
+2024_Belgian Grand Prix,RIC,2024,train,10,3,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,RUS,2024,train,20,4,,3,4,outer,4,,3.0,,,
+2024_Belgian Grand Prix,SAI,2024,train,6,3,,3,4,outer,4,,3.0,,,
+2024_Belgian Grand Prix,SAR,2024,train,17,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,STR,2024,train,11,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,TSU,2024,train,16,4,,4,4,outer,4,,4.0,,,
+2024_Belgian Grand Prix,VER,2024,train,4,3,,4,4,outer,4,,1.0,,,
+2024_Belgian Grand Prix,ZHO,2024,train,19,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,ALB,2024,train,20,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,ALO,2024,train,8,3,,3,4,outer,4,,3.0,,,
+2024_Singapore Grand Prix,BOT,2024,train,16,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,COL,2024,train,11,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,GAS,2024,train,17,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,HAM,2024,train,6,3,,2,4,outer,4,,3.0,,,
+2024_Singapore Grand Prix,HUL,2024,train,9,3,,3,4,outer,4,,3.0,,,
+2024_Singapore Grand Prix,LEC,2024,train,5,3,,3,4,outer,4,,3.0,,,
+2024_Singapore Grand Prix,MAG,2024,train,19,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,NOR,2024,train,1,0,,0,4,outer,4,,0.0,,,
+2024_Singapore Grand Prix,OCO,2024,train,13,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,PER,2024,train,10,3,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,PIA,2024,train,3,2,,3,4,outer,4,,2.0,,,
+2024_Singapore Grand Prix,RIC,2024,train,18,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,RUS,2024,train,4,3,,3,4,outer,4,,3.0,,,
+2024_Singapore Grand Prix,SAI,2024,train,7,3,,3,4,outer,4,,3.0,,,
+2024_Singapore Grand Prix,STR,2024,train,14,4,,4,4,outer,4,,4.0,,,
+2024_Singapore Grand Prix,TSU,2024,train,12,4,,3,4,outer,4,,3.0,,,
+2024_Singapore Grand Prix,VER,2024,train,2,1,,1,4,outer,4,,1.0,,,
+2024_Singapore Grand Prix,ZHO,2024,train,15,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,ALB,2024,train,19,4,,3,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,ALO,2024,train,18,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,BOT,2024,train,14,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,COL,2024,train,12,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,GAS,2024,train,10,3,,3,4,outer,4,,3.0,,,
+2024_Mexico City Grand Prix,HAM,2024,train,4,3,,3,4,outer,4,,3.0,,,
+2024_Mexico City Grand Prix,HUL,2024,train,9,3,,3,4,outer,4,,3.0,,,
+2024_Mexico City Grand Prix,LAW,2024,train,16,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,LEC,2024,train,3,2,,3,4,outer,4,,2.0,,,
+2024_Mexico City Grand Prix,MAG,2024,train,7,3,,3,4,outer,4,,3.0,,,
+2024_Mexico City Grand Prix,NOR,2024,train,2,1,,2,4,outer,4,,3.0,,,
+2024_Mexico City Grand Prix,OCO,2024,train,13,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,PER,2024,train,17,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,PIA,2024,train,8,3,,4,4,outer,4,,3.0,,,
+2024_Mexico City Grand Prix,RUS,2024,train,5,3,,3,4,outer,4,,3.0,,,
+2024_Mexico City Grand Prix,SAI,2024,train,1,0,,0,4,outer,4,,0.0,,,
+2024_Mexico City Grand Prix,STR,2024,train,11,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,TSU,2024,train,20,4,,4,4,outer,4,,4.0,,,
+2024_Mexico City Grand Prix,VER,2024,train,6,3,,1,4,outer,4,,1.0,,,
+2024_Mexico City Grand Prix,ZHO,2024,train,15,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,ALB,2024,train,11,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,ALO,2024,train,9,3,,3,4,outer,4,,3.0,,,
+2024_Abu Dhabi Grand Prix,BOT,2024,train,18,4,,3,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,COL,2024,train,19,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,DOO,2024,train,15,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,GAS,2024,train,7,3,,3,4,outer,4,,3.0,,,
+2024_Abu Dhabi Grand Prix,HAM,2024,train,4,3,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,HUL,2024,train,8,3,,3,4,outer,4,,3.0,,,
+2024_Abu Dhabi Grand Prix,LAW,2024,train,17,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,LEC,2024,train,3,2,,4,4,outer,4,,3.0,,,
+2024_Abu Dhabi Grand Prix,MAG,2024,train,16,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,NOR,2024,train,1,0,,0,4,outer,4,,0.0,,,
+2024_Abu Dhabi Grand Prix,PER,2024,train,20,4,,3,4,outer,4,,3.0,,,
+2024_Abu Dhabi Grand Prix,PIA,2024,train,10,3,,1,4,outer,4,,1.0,,,
+2024_Abu Dhabi Grand Prix,RUS,2024,train,5,3,,3,4,outer,4,,3.0,,,
+2024_Abu Dhabi Grand Prix,SAI,2024,train,2,1,,2,4,outer,4,,2.0,,,
+2024_Abu Dhabi Grand Prix,STR,2024,train,14,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,TSU,2024,train,12,4,,4,4,outer,4,,4.0,,,
+2024_Abu Dhabi Grand Prix,VER,2024,train,6,3,,3,4,outer,4,,3.0,,,
+2024_Abu Dhabi Grand Prix,ZHO,2024,train,13,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,ALB,2025,train,5,3,,3,4,outer,4,,3.0,,,
+2025_Australian Grand Prix,ALO,2025,train,17,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,ANT,2025,train,4,3,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,BEA,2025,train,14,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,BOR,2025,train,16,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,DOO,2025,train,19,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,GAS,2025,train,11,4,,3,4,outer,4,,3.0,,,
+2025_Australian Grand Prix,HAD,2025,train,20,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,HAM,2025,train,10,3,,3,4,outer,4,,3.0,,,
+2025_Australian Grand Prix,HUL,2025,train,7,3,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,LAW,2025,train,15,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,LEC,2025,train,8,3,,3,4,outer,4,,3.0,,,
+2025_Australian Grand Prix,NOR,2025,train,1,0,,0,4,outer,4,,0.0,,,
+2025_Australian Grand Prix,OCO,2025,train,13,4,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,PIA,2025,train,9,3,,1,4,outer,4,,1.0,,,
+2025_Australian Grand Prix,RUS,2025,train,3,2,,3,4,outer,4,,3.0,,,
+2025_Australian Grand Prix,SAI,2025,train,18,4,,3,4,outer,4,,3.0,,,
+2025_Australian Grand Prix,STR,2025,train,6,3,,4,4,outer,4,,4.0,,,
+2025_Australian Grand Prix,TSU,2025,train,12,4,,3,4,outer,4,,3.0,,,
+2025_Australian Grand Prix,VER,2025,train,2,1,,2,4,outer,4,,2.0,,,
+2025_Chinese Grand Prix,ALB,2025,train,7,3,,3,4,outer,4,,3.0,,,
+2025_Chinese Grand Prix,ALO,2025,train,17,4,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,ANT,2025,train,6,3,,3,4,outer,4,,3.0,,,
+2025_Chinese Grand Prix,BEA,2025,train,8,3,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,BOR,2025,train,14,4,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,DOO,2025,train,13,4,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,GAS,2025,train,20,4,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,HAD,2025,train,11,4,,3,4,outer,4,,3.0,,,
+2025_Chinese Grand Prix,HAM,2025,train,19,4,,3,4,outer,4,,3.0,,,
+2025_Chinese Grand Prix,HUL,2025,train,15,4,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,LAW,2025,train,12,4,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,LEC,2025,train,18,4,,3,4,outer,4,,3.0,,,
+2025_Chinese Grand Prix,NOR,2025,train,2,1,,2,4,outer,4,,2.0,,,
+2025_Chinese Grand Prix,OCO,2025,train,5,3,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,PIA,2025,train,1,0,,0,4,outer,4,,0.0,,,
+2025_Chinese Grand Prix,RUS,2025,train,3,2,,1,4,outer,4,,1.0,,,
+2025_Chinese Grand Prix,SAI,2025,train,10,3,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,STR,2025,train,9,3,,4,4,outer,4,,4.0,,,
+2025_Chinese Grand Prix,TSU,2025,train,16,4,,3,4,outer,4,,3.0,,,
+2025_Chinese Grand Prix,VER,2025,train,4,3,,3,4,outer,4,,3.0,,,
+2025_United States Grand Prix,ALB,2025,train,14,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,ALO,2025,train,10,3,,3,4,outer,4,,4.0,,,
+2025_United States Grand Prix,ANT,2025,train,13,4,,3,4,outer,4,,3.0,,,
+2025_United States Grand Prix,BEA,2025,train,9,3,,3,4,outer,4,,3.0,,,
+2025_United States Grand Prix,BOR,2025,train,18,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,COL,2025,train,17,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,GAS,2025,train,19,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,HAD,2025,train,16,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,HAM,2025,train,4,3,,3,4,outer,4,,3.0,,,
+2025_United States Grand Prix,HUL,2025,train,8,3,,4,4,outer,4,,3.0,,,
+2025_United States Grand Prix,LAW,2025,train,11,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,LEC,2025,train,3,2,,2,4,outer,4,,3.0,,,
+2025_United States Grand Prix,NOR,2025,train,2,1,,1,4,outer,4,,0.0,,,
+2025_United States Grand Prix,OCO,2025,train,15,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,PIA,2025,train,5,3,,3,4,outer,4,,2.0,,,
+2025_United States Grand Prix,RUS,2025,train,6,3,,3,4,outer,4,,3.0,,,
+2025_United States Grand Prix,SAI,2025,train,20,4,,3,4,outer,4,,4.0,,,
+2025_United States Grand Prix,STR,2025,train,12,4,,4,4,outer,4,,4.0,,,
+2025_United States Grand Prix,TSU,2025,train,7,3,,4,4,outer,4,,3.0,,,
+2025_United States Grand Prix,VER,2025,train,1,0,,0,4,outer,4,,1.0,,,
+2022_Bahrain Grand Prix,ALB,2022,train,13,4,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,ALO,2022,train,9,3,,3,4,outer,5,3.0,,,,
+2022_Bahrain Grand Prix,BOT,2022,train,6,3,,3,4,outer,5,3.0,,,,
+2022_Bahrain Grand Prix,GAS,2022,train,20,4,,3,4,outer,5,3.0,,,,
+2022_Bahrain Grand Prix,HAM,2022,train,3,2,,3,4,outer,5,3.0,,,,
+2022_Bahrain Grand Prix,HUL,2022,train,17,4,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,LAT,2022,train,16,4,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,LEC,2022,train,1,0,,0,4,outer,5,0.0,,,,
+2022_Bahrain Grand Prix,MAG,2022,train,5,3,,3,4,outer,5,3.0,,,,
+2022_Bahrain Grand Prix,MSC,2022,train,11,4,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,NOR,2022,train,15,4,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,OCO,2022,train,7,3,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,PER,2022,train,18,4,,3,4,outer,5,3.0,,,,
+2022_Bahrain Grand Prix,RIC,2022,train,14,4,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,RUS,2022,train,4,3,,3,4,outer,5,3.0,,,,
+2022_Bahrain Grand Prix,SAI,2022,train,2,1,,2,4,outer,5,2.0,,,,
+2022_Bahrain Grand Prix,STR,2022,train,12,4,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,TSU,2022,train,8,3,,4,4,outer,5,4.0,,,,
+2022_Bahrain Grand Prix,VER,2022,train,19,4,,1,4,outer,5,1.0,,,,
+2022_Bahrain Grand Prix,ZHO,2022,train,10,3,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,ALB,2022,train,11,4,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,ALO,2022,train,19,4,,3,4,outer,5,3.0,,,,
+2022_Emilia Romagna Grand Prix,BOT,2022,train,5,3,,3,4,outer,5,3.0,,,,
+2022_Emilia Romagna Grand Prix,GAS,2022,train,12,4,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,HAM,2022,train,13,4,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,LAT,2022,train,16,4,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,LEC,2022,train,6,3,,1,4,outer,5,1.0,,,,
+2022_Emilia Romagna Grand Prix,MAG,2022,train,9,3,,3,4,outer,5,3.0,,,,
+2022_Emilia Romagna Grand Prix,MSC,2022,train,17,4,,3,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,NOR,2022,train,3,2,,3,4,outer,5,3.0,,,,
+2022_Emilia Romagna Grand Prix,OCO,2022,train,14,4,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,PER,2022,train,2,1,,2,4,outer,5,2.0,,,,
+2022_Emilia Romagna Grand Prix,RIC,2022,train,18,4,,3,4,outer,5,3.0,,,,
+2022_Emilia Romagna Grand Prix,RUS,2022,train,4,3,,4,4,outer,5,3.0,,,,
+2022_Emilia Romagna Grand Prix,SAI,2022,train,20,4,,3,4,outer,5,3.0,,,,
+2022_Emilia Romagna Grand Prix,STR,2022,train,10,3,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,TSU,2022,train,7,3,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,VER,2022,train,1,0,,0,4,outer,5,0.0,,,,
+2022_Emilia Romagna Grand Prix,VET,2022,train,8,3,,4,4,outer,5,4.0,,,,
+2022_Emilia Romagna Grand Prix,ZHO,2022,train,15,4,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,ALB,2022,train,9,3,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,ALO,2022,train,11,4,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,BOT,2022,train,7,3,,3,4,outer,5,3.0,,,,
+2022_Miami Grand Prix,GAS,2022,train,18,4,,3,4,outer,5,3.0,,,,
+2022_Miami Grand Prix,HAM,2022,train,6,3,,3,4,outer,5,3.0,,,,
+2022_Miami Grand Prix,LAT,2022,train,14,4,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,LEC,2022,train,2,1,,0,4,outer,5,0.0,,,,
+2022_Miami Grand Prix,MAG,2022,train,16,4,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,MSC,2022,train,15,4,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,NOR,2022,train,19,4,,3,4,outer,5,3.0,,,,
+2022_Miami Grand Prix,OCO,2022,train,8,3,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,PER,2022,train,4,3,,3,4,outer,5,3.0,,,,
+2022_Miami Grand Prix,RIC,2022,train,13,4,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,RUS,2022,train,5,3,,4,4,outer,5,3.0,,,,
+2022_Miami Grand Prix,SAI,2022,train,3,2,,1,4,outer,5,1.0,,,,
+2022_Miami Grand Prix,STR,2022,train,10,3,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,TSU,2022,train,12,4,,3,4,outer,5,3.0,,,,
+2022_Miami Grand Prix,VER,2022,train,1,0,,2,4,outer,5,2.0,,,,
+2022_Miami Grand Prix,VET,2022,train,17,4,,4,4,outer,5,4.0,,,,
+2022_Miami Grand Prix,ZHO,2022,train,20,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,ALB,2022,train,12,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,ALO,2022,train,19,4,,3,4,outer,5,3.0,,,,
+2022_Mexico City Grand Prix,BOT,2022,train,10,3,,3,4,outer,5,3.0,,,,
+2022_Mexico City Grand Prix,GAS,2022,train,11,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,HAM,2022,train,2,1,,2,4,outer,5,3.0,,,,
+2022_Mexico City Grand Prix,LAT,2022,train,18,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,LEC,2022,train,6,3,,3,4,outer,5,3.0,,,,
+2022_Mexico City Grand Prix,MAG,2022,train,17,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,MSC,2022,train,16,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,NOR,2022,train,9,3,,3,4,outer,5,3.0,,,,
+2022_Mexico City Grand Prix,OCO,2022,train,8,3,,3,4,outer,5,3.0,,,,
+2022_Mexico City Grand Prix,PER,2022,train,3,2,,3,4,outer,5,2.0,,,,
+2022_Mexico City Grand Prix,RIC,2022,train,7,3,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,RUS,2022,train,4,3,,1,4,outer,5,1.0,,,,
+2022_Mexico City Grand Prix,SAI,2022,train,5,3,,3,4,outer,5,3.0,,,,
+2022_Mexico City Grand Prix,STR,2022,train,15,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,TSU,2022,train,20,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,VER,2022,train,1,0,,0,4,outer,5,0.0,,,,
+2022_Mexico City Grand Prix,VET,2022,train,14,4,,4,4,outer,5,4.0,,,,
+2022_Mexico City Grand Prix,ZHO,2022,train,13,4,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,ALB,2022,train,15,4,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,ALO,2022,train,5,3,,4,4,outer,5,3.0,,,,
+2022_São Paulo Grand Prix,BOT,2022,train,9,3,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,GAS,2022,train,14,4,,3,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,HAM,2022,train,2,1,,1,4,outer,5,2.0,,,,
+2022_São Paulo Grand Prix,LAT,2022,train,16,4,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,LEC,2022,train,4,3,,3,4,outer,5,3.0,,,,
+2022_São Paulo Grand Prix,MAG,2022,train,19,4,,3,4,outer,5,3.0,,,,
+2022_São Paulo Grand Prix,MSC,2022,train,13,4,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,NOR,2022,train,18,4,,3,4,outer,5,3.0,,,,
+2022_São Paulo Grand Prix,OCO,2022,train,8,3,,4,4,outer,5,3.0,,,,
+2022_São Paulo Grand Prix,PER,2022,train,7,3,,3,4,outer,5,3.0,,,,
+2022_São Paulo Grand Prix,RIC,2022,train,20,4,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,RUS,2022,train,1,0,,0,4,outer,5,1.0,,,,
+2022_São Paulo Grand Prix,SAI,2022,train,3,2,,3,4,outer,5,3.0,,,,
+2022_São Paulo Grand Prix,STR,2022,train,10,3,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,TSU,2022,train,17,4,,4,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,VER,2022,train,6,3,,2,4,outer,5,0.0,,,,
+2022_São Paulo Grand Prix,VET,2022,train,11,4,,3,4,outer,5,4.0,,,,
+2022_São Paulo Grand Prix,ZHO,2022,train,12,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,ALB,2023,train,12,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,ALO,2023,train,4,3,,3,4,outer,5,3.0,,,,
+2023_Azerbaijan Grand Prix,BOT,2023,train,18,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,DEV,2023,train,20,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,GAS,2023,train,14,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,HAM,2023,train,6,3,,3,4,outer,5,3.0,,,,
+2023_Azerbaijan Grand Prix,HUL,2023,train,17,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,LEC,2023,train,3,2,,0,4,outer,5,1.0,,,,
+2023_Azerbaijan Grand Prix,MAG,2023,train,13,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,NOR,2023,train,9,3,,3,4,outer,5,3.0,,,,
+2023_Azerbaijan Grand Prix,OCO,2023,train,15,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,PER,2023,train,1,0,,2,4,outer,5,2.0,,,,
+2023_Azerbaijan Grand Prix,PIA,2023,train,11,4,,3,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,RUS,2023,train,8,3,,4,4,outer,5,3.0,,,,
+2023_Azerbaijan Grand Prix,SAI,2023,train,5,3,,3,4,outer,5,3.0,,,,
+2023_Azerbaijan Grand Prix,SAR,2023,train,16,4,,4,4,outer,5,4.0,,,,
+2023_Azerbaijan Grand Prix,STR,2023,train,7,3,,3,4,outer,5,3.0,,,,
+2023_Azerbaijan Grand Prix,TSU,2023,train,10,3,,3,4,outer,5,3.0,,,,
+2023_Azerbaijan Grand Prix,VER,2023,train,2,1,,1,4,outer,5,0.0,,,,
+2023_Azerbaijan Grand Prix,ZHO,2023,train,19,4,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,ALB,2023,train,8,3,,3,4,outer,5,3.0,,,,
+2023_Dutch Grand Prix,ALO,2023,train,2,1,,3,4,outer,5,3.0,,,,
+2023_Dutch Grand Prix,BOT,2023,train,14,4,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,GAS,2023,train,3,2,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,HAM,2023,train,6,3,,4,4,outer,5,3.0,,,,
+2023_Dutch Grand Prix,HUL,2023,train,12,4,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,LAW,2023,train,13,4,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,LEC,2023,train,19,4,,3,4,outer,5,3.0,,,,
+2023_Dutch Grand Prix,MAG,2023,train,16,4,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,NOR,2023,train,7,3,,1,4,outer,5,1.0,,,,
+2023_Dutch Grand Prix,OCO,2023,train,10,3,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,PER,2023,train,4,3,,3,4,outer,5,2.0,,,,
+2023_Dutch Grand Prix,PIA,2023,train,9,3,,3,4,outer,5,3.0,,,,
+2023_Dutch Grand Prix,RUS,2023,train,17,4,,2,4,outer,5,3.0,,,,
+2023_Dutch Grand Prix,SAI,2023,train,5,3,,3,4,outer,5,3.0,,,,
+2023_Dutch Grand Prix,SAR,2023,train,20,4,,3,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,STR,2023,train,11,4,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,TSU,2023,train,15,4,,4,4,outer,5,4.0,,,,
+2023_Dutch Grand Prix,VER,2023,train,1,0,,0,4,outer,5,0.0,,,,
+2023_Dutch Grand Prix,ZHO,2023,train,18,4,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,ALB,2023,train,11,4,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,ALO,2023,train,15,4,,3,4,outer,5,3.0,,,,
+2023_Singapore Grand Prix,BOT,2023,train,17,4,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,GAS,2023,train,6,3,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,HAM,2023,train,3,2,,3,4,outer,5,3.0,,,,
+2023_Singapore Grand Prix,HUL,2023,train,13,4,,3,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,LAW,2023,train,9,3,,3,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,LEC,2023,train,4,3,,2,4,outer,5,2.0,,,,
+2023_Singapore Grand Prix,MAG,2023,train,10,3,,3,4,outer,5,3.0,,,,
+2023_Singapore Grand Prix,NOR,2023,train,2,1,,3,4,outer,5,3.0,,,,
+2023_Singapore Grand Prix,OCO,2023,train,18,4,,3,4,outer,5,3.0,,,,
+2023_Singapore Grand Prix,PER,2023,train,8,3,,4,4,outer,5,3.0,,,,
+2023_Singapore Grand Prix,PIA,2023,train,7,3,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,RUS,2023,train,16,4,,1,4,outer,5,1.0,,,,
+2023_Singapore Grand Prix,SAI,2023,train,1,0,,0,4,outer,5,0.0,,,,
+2023_Singapore Grand Prix,SAR,2023,train,14,4,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,STR,2023,train,20,4,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,TSU,2023,train,19,4,,4,4,outer,5,4.0,,,,
+2023_Singapore Grand Prix,VER,2023,train,5,3,,4,4,outer,5,3.0,,,,
+2023_Singapore Grand Prix,ZHO,2023,train,12,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,ALB,2023,train,9,3,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,ALO,2023,train,18,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,BOT,2023,train,15,4,,3,4,outer,5,3.0,,,,
+2023_Mexico City Grand Prix,GAS,2023,train,11,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,HAM,2023,train,2,1,,3,4,outer,5,3.0,,,,
+2023_Mexico City Grand Prix,HUL,2023,train,13,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,LEC,2023,train,3,2,,0,4,outer,5,0.0,,,,
+2023_Mexico City Grand Prix,MAG,2023,train,19,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,NOR,2023,train,5,3,,4,4,outer,5,3.0,,,,
+2023_Mexico City Grand Prix,OCO,2023,train,10,3,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,PER,2023,train,20,4,,3,4,outer,5,3.0,,,,
+2023_Mexico City Grand Prix,PIA,2023,train,8,3,,3,4,outer,5,3.0,,,,
+2023_Mexico City Grand Prix,RIC,2023,train,7,3,,3,4,outer,5,3.0,,,,
+2023_Mexico City Grand Prix,RUS,2023,train,6,3,,3,4,outer,5,3.0,,,,
+2023_Mexico City Grand Prix,SAI,2023,train,4,3,,1,4,outer,5,1.0,,,,
+2023_Mexico City Grand Prix,SAR,2023,train,16,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,STR,2023,train,17,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,TSU,2023,train,12,4,,4,4,outer,5,4.0,,,,
+2023_Mexico City Grand Prix,VER,2023,train,1,0,,2,4,outer,5,2.0,,,,
+2023_Mexico City Grand Prix,ZHO,2023,train,14,4,,3,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,ALB,2024,train,11,4,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,ALO,2024,train,8,3,,3,4,outer,5,3.0,,,,
+2024_Australian Grand Prix,BOT,2024,train,14,4,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,GAS,2024,train,13,4,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,HAM,2024,train,18,4,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,HUL,2024,train,9,3,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,LEC,2024,train,2,1,,3,4,outer,5,3.0,,,,
+2024_Australian Grand Prix,MAG,2024,train,10,3,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,NOR,2024,train,3,2,,2,4,outer,5,3.0,,,,
+2024_Australian Grand Prix,OCO,2024,train,16,4,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,PER,2024,train,5,3,,3,4,outer,5,2.0,,,,
+2024_Australian Grand Prix,PIA,2024,train,4,3,,3,4,outer,5,3.0,,,,
+2024_Australian Grand Prix,RIC,2024,train,12,4,,4,4,outer,5,4.0,,,,
+2024_Australian Grand Prix,RUS,2024,train,17,4,,3,4,outer,5,3.0,,,,
+2024_Australian Grand Prix,SAI,2024,train,1,0,,1,4,outer,5,1.0,,,,
+2024_Australian Grand Prix,STR,2024,train,6,3,,3,4,outer,5,3.0,,,,
+2024_Australian Grand Prix,TSU,2024,train,7,3,,3,4,outer,5,3.0,,,,
+2024_Australian Grand Prix,VER,2024,train,19,4,,0,4,outer,5,0.0,,,,
+2024_Australian Grand Prix,ZHO,2024,train,15,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,ALB,2024,train,18,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,ALO,2024,train,9,3,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,BOT,2024,train,16,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,GAS,2024,train,12,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,HAM,2024,train,6,3,,3,4,outer,5,3.0,,,,
+2024_Miami Grand Prix,HUL,2024,train,11,4,,3,4,outer,5,3.0,,,,
+2024_Miami Grand Prix,LEC,2024,train,3,2,,1,4,outer,5,3.0,,,,
+2024_Miami Grand Prix,MAG,2024,train,19,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,NOR,2024,train,1,0,,3,4,outer,5,3.0,,,,
+2024_Miami Grand Prix,OCO,2024,train,10,3,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,PER,2024,train,4,3,,3,4,outer,5,1.0,,,,
+2024_Miami Grand Prix,PIA,2024,train,13,4,,3,4,outer,5,3.0,,,,
+2024_Miami Grand Prix,RIC,2024,train,15,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,RUS,2024,train,8,3,,3,4,outer,5,3.0,,,,
+2024_Miami Grand Prix,SAI,2024,train,5,3,,2,4,outer,5,2.0,,,,
+2024_Miami Grand Prix,SAR,2024,train,20,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,STR,2024,train,17,4,,4,4,outer,5,4.0,,,,
+2024_Miami Grand Prix,TSU,2024,train,7,3,,3,4,outer,5,3.0,,,,
+2024_Miami Grand Prix,VER,2024,train,2,1,,0,4,outer,5,0.0,,,,
+2024_Miami Grand Prix,ZHO,2024,train,14,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,ALB,2024,train,18,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,ALO,2024,train,12,4,,3,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,BOT,2024,train,16,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,GAS,2024,train,9,3,,3,4,outer,5,3.0,,,,
+2024_Spanish Grand Prix,HAM,2024,train,3,2,,2,4,outer,5,2.0,,,,
+2024_Spanish Grand Prix,HUL,2024,train,11,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,LEC,2024,train,5,3,,3,4,outer,5,3.0,,,,
+2024_Spanish Grand Prix,MAG,2024,train,17,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,NOR,2024,train,2,1,,0,4,outer,5,0.0,,,,
+2024_Spanish Grand Prix,OCO,2024,train,10,3,,3,4,outer,5,3.0,,,,
+2024_Spanish Grand Prix,PER,2024,train,8,3,,4,4,outer,5,3.0,,,,
+2024_Spanish Grand Prix,PIA,2024,train,7,3,,3,4,outer,5,3.0,,,,
+2024_Spanish Grand Prix,RIC,2024,train,15,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,RUS,2024,train,4,3,,3,4,outer,5,3.0,,,,
+2024_Spanish Grand Prix,SAI,2024,train,6,3,,3,4,outer,5,3.0,,,,
+2024_Spanish Grand Prix,SAR,2024,train,20,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,STR,2024,train,14,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,TSU,2024,train,19,4,,4,4,outer,5,4.0,,,,
+2024_Spanish Grand Prix,VER,2024,train,1,0,,1,4,outer,5,1.0,,,,
+2024_Spanish Grand Prix,ZHO,2024,train,13,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,ALB,2024,train,9,3,,3,4,outer,5,3.0,,,,
+2024_British Grand Prix,ALO,2024,train,8,3,,3,4,outer,5,4.0,,,,
+2024_British Grand Prix,BOT,2024,train,15,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,GAS,2024,train,20,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,HAM,2024,train,1,0,,1,4,outer,5,1.0,,,,
+2024_British Grand Prix,HUL,2024,train,6,3,,3,4,outer,5,3.0,,,,
+2024_British Grand Prix,LEC,2024,train,14,4,,4,4,outer,5,3.0,,,,
+2024_British Grand Prix,MAG,2024,train,12,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,NOR,2024,train,3,2,,2,4,outer,5,2.0,,,,
+2024_British Grand Prix,OCO,2024,train,16,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,PER,2024,train,17,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,PIA,2024,train,4,3,,3,4,outer,5,3.0,,,,
+2024_British Grand Prix,RIC,2024,train,13,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,RUS,2024,train,19,4,,0,4,outer,5,0.0,,,,
+2024_British Grand Prix,SAI,2024,train,5,3,,3,4,outer,5,3.0,,,,
+2024_British Grand Prix,SAR,2024,train,11,4,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,STR,2024,train,7,3,,3,4,outer,5,3.0,,,,
+2024_British Grand Prix,TSU,2024,train,10,3,,4,4,outer,5,4.0,,,,
+2024_British Grand Prix,VER,2024,train,2,1,,3,4,outer,5,3.0,,,,
+2024_British Grand Prix,ZHO,2024,train,18,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,ALB,2024,train,14,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,ALO,2024,train,11,4,,3,4,outer,5,3.0,,,,
+2024_Hungarian Grand Prix,BOT,2024,train,16,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,GAS,2024,train,20,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,HAM,2024,train,3,2,,3,4,outer,5,3.0,,,,
+2024_Hungarian Grand Prix,HUL,2024,train,13,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,LEC,2024,train,4,3,,3,4,outer,5,3.0,,,,
+2024_Hungarian Grand Prix,MAG,2024,train,15,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,NOR,2024,train,2,1,,0,4,outer,5,0.0,,,,
+2024_Hungarian Grand Prix,OCO,2024,train,18,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,PER,2024,train,7,3,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,PIA,2024,train,1,0,,1,4,outer,5,1.0,,,,
+2024_Hungarian Grand Prix,RIC,2024,train,12,4,,3,4,outer,5,3.0,,,,
+2024_Hungarian Grand Prix,RUS,2024,train,8,3,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,SAI,2024,train,6,3,,3,4,outer,5,2.0,,,,
+2024_Hungarian Grand Prix,SAR,2024,train,17,4,,4,4,outer,5,4.0,,,,
+2024_Hungarian Grand Prix,STR,2024,train,10,3,,3,4,outer,5,3.0,,,,
+2024_Hungarian Grand Prix,TSU,2024,train,9,3,,3,4,outer,5,3.0,,,,
+2024_Hungarian Grand Prix,VER,2024,train,5,3,,2,4,outer,5,3.0,,,,
+2024_Hungarian Grand Prix,ZHO,2024,train,19,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,ALB,2025,train,12,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,ALO,2025,train,15,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,ANT,2025,train,11,4,,3,4,outer,5,3.0,,,,
+2025_Bahrain Grand Prix,BEA,2025,train,10,3,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,BOR,2025,train,18,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,DOO,2025,train,14,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,GAS,2025,train,7,3,,3,4,outer,5,3.0,,,,
+2025_Bahrain Grand Prix,HAD,2025,train,13,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,HAM,2025,train,5,3,,3,4,outer,5,3.0,,,,
+2025_Bahrain Grand Prix,HUL,2025,train,20,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,LAW,2025,train,16,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,LEC,2025,train,4,3,,1,4,outer,5,3.0,,,,
+2025_Bahrain Grand Prix,NOR,2025,train,3,2,,3,4,outer,5,2.0,,,,
+2025_Bahrain Grand Prix,OCO,2025,train,8,3,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,PIA,2025,train,1,0,,0,4,outer,5,0.0,,,,
+2025_Bahrain Grand Prix,RUS,2025,train,2,1,,2,4,outer,5,1.0,,,,
+2025_Bahrain Grand Prix,SAI,2025,train,19,4,,3,4,outer,5,3.0,,,,
+2025_Bahrain Grand Prix,STR,2025,train,17,4,,4,4,outer,5,4.0,,,,
+2025_Bahrain Grand Prix,TSU,2025,train,9,3,,3,4,outer,5,3.0,,,,
+2025_Bahrain Grand Prix,VER,2025,train,6,3,,3,4,outer,5,3.0,,,,
+2025_Mexico City Grand Prix,ALB,2025,train,12,4,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,ALO,2025,train,18,4,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,ANT,2025,train,6,3,,3,4,outer,5,3.0,,,,
+2025_Mexico City Grand Prix,BEA,2025,train,4,3,,3,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,BOR,2025,train,10,3,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,COL,2025,train,16,4,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,GAS,2025,train,15,4,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,HAD,2025,train,13,4,,3,4,outer,5,3.0,,,,
+2025_Mexico City Grand Prix,HAM,2025,train,8,3,,2,4,outer,5,2.0,,,,
+2025_Mexico City Grand Prix,HUL,2025,train,19,4,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,LAW,2025,train,20,4,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,LEC,2025,train,2,1,,1,4,outer,5,1.0,,,,
+2025_Mexico City Grand Prix,NOR,2025,train,1,0,,0,4,outer,5,0.0,,,,
+2025_Mexico City Grand Prix,OCO,2025,train,9,3,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,PIA,2025,train,5,3,,3,4,outer,5,3.0,,,,
+2025_Mexico City Grand Prix,RUS,2025,train,7,3,,3,4,outer,5,3.0,,,,
+2025_Mexico City Grand Prix,SAI,2025,train,17,4,,4,4,outer,5,3.0,,,,
+2025_Mexico City Grand Prix,STR,2025,train,14,4,,4,4,outer,5,4.0,,,,
+2025_Mexico City Grand Prix,TSU,2025,train,11,4,,3,4,outer,5,3.0,,,,
+2025_Mexico City Grand Prix,VER,2025,train,3,2,,3,4,outer,5,3.0,,,,
+2025_Japanese Grand Prix,ALB,2025,test,9,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,ALO,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,ANT,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,BEA,2025,test,10,3,3.0,3,4,held12,0,3.0,4.0,3.0,4.0,4.0
+2025_Japanese Grand Prix,BOR,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,DOO,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,GAS,2025,test,13,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,HAD,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,HAM,2025,test,7,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,HUL,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,LAW,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,LEC,2025,test,4,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,NOR,2025,test,2,1,1.0,1,4,held12,0,1.0,0.0,0.0,0.0,0.0
+2025_Japanese Grand Prix,OCO,2025,test,18,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,PIA,2025,test,3,2,2.0,2,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Japanese Grand Prix,RUS,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,SAI,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,STR,2025,test,20,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,TSU,2025,test,12,4,4.0,4,4,held12,0,4.0,3.0,4.0,3.0,3.0
+2025_Japanese Grand Prix,VER,2025,test,1,0,0.0,0,4,held12,0,0.0,1.0,1.0,1.0,1.0
+2025_Emilia Romagna Grand Prix,ALB,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,ALO,2025,test,11,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,ANT,2025,test,19,4,4.0,4,4,held12,0,3.0,3.0,4.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,BEA,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,BOR,2025,test,18,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,COL,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,GAS,2025,test,13,4,3.0,3,4,held12,0,4.0,4.0,3.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,HAD,2025,test,9,3,3.0,3,4,held12,0,3.0,4.0,3.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,HAM,2025,test,4,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,HUL,2025,test,12,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,LAW,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,LEC,2025,test,6,3,4.0,4,4,held12,0,4.0,3.0,4.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,NOR,2025,test,2,1,1.0,3,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Emilia Romagna Grand Prix,OCO,2025,test,20,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,PIA,2025,test,3,2,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Emilia Romagna Grand Prix,RUS,2025,test,7,3,2.0,2,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Emilia Romagna Grand Prix,SAI,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,STR,2025,test,15,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,TSU,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,VER,2025,test,1,0,3.0,1,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,ALB,2025,test,9,3,4.0,3,4,held12,0,4.0,4.0,3.0,4.0,4.0
+2025_Monaco Grand Prix,ALO,2025,test,19,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,ANT,2025,test,18,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,BEA,2025,test,12,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,BOR,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,COL,2025,test,13,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,GAS,2025,test,20,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,HAD,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,HAM,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,HUL,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,LAW,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,LEC,2025,test,2,1,2.0,1,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Monaco Grand Prix,NOR,2025,test,1,0,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Monaco Grand Prix,OCO,2025,test,7,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,PIA,2025,test,3,2,1.0,2,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Monaco Grand Prix,RUS,2025,test,11,4,3.0,4,4,held12,0,3.0,3.0,4.0,3.0,3.0
+2025_Monaco Grand Prix,SAI,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,STR,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,TSU,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,VER,2025,test,4,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,ALB,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,ALO,2025,test,9,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,ANT,2025,test,18,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,BEA,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,BOR,2025,test,12,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,COL,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,GAS,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,HAD,2025,test,7,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,HAM,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,HUL,2025,test,5,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,LAW,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,LEC,2025,test,3,2,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,NOR,2025,test,2,1,1.0,1,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Spanish Grand Prix,OCO,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,PIA,2025,test,1,0,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Spanish Grand Prix,RUS,2025,test,4,3,2.0,3,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Spanish Grand Prix,SAI,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,TSU,2025,test,13,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,VER,2025,test,10,3,3.0,2,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,ALB,2025,test,20,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,ALO,2025,test,7,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,ANT,2025,test,3,2,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,BEA,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,BOR,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,COL,2025,test,13,4,4.0,3,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,GAS,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,HAD,2025,test,16,4,3.0,4,4,held12,0,3.0,4.0,3.0,4.0,4.0
+2025_Canadian Grand Prix,HAM,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,HUL,2025,test,8,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,LAW,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,LEC,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,NOR,2025,test,18,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,OCO,2025,test,9,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,PIA,2025,test,4,3,1.0,2,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Canadian Grand Prix,RUS,2025,test,1,0,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Canadian Grand Prix,SAI,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,STR,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,TSU,2025,test,12,4,4.0,4,4,held12,0,4.0,3.0,4.0,3.0,3.0
+2025_Canadian Grand Prix,VER,2025,test,2,1,2.0,1,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Austrian Grand Prix,ALB,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,ALO,2025,test,7,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,ANT,2025,test,19,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,BEA,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,BOR,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,COL,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,GAS,2025,test,13,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,HAD,2025,test,12,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,HAM,2025,test,4,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,HUL,2025,test,9,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,LAW,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,LEC,2025,test,3,2,2.0,1,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Austrian Grand Prix,NOR,2025,test,1,0,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Austrian Grand Prix,OCO,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,PIA,2025,test,2,1,1.0,2,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Austrian Grand Prix,RUS,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,SAI,2025,test,20,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,STR,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,TSU,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,VER,2025,test,18,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,ALB,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,ALO,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,ANT,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,BEA,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,BOR,2025,test,9,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,COL,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,GAS,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,HAD,2025,test,20,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,HAM,2025,test,7,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,HUL,2025,test,12,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,LAW,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,LEC,2025,test,3,2,2.0,2,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Belgian Grand Prix,NOR,2025,test,2,1,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Belgian Grand Prix,OCO,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,PIA,2025,test,1,0,1.0,1,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Belgian Grand Prix,RUS,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,SAI,2025,test,18,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,STR,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,TSU,2025,test,13,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,VER,2025,test,4,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,ALB,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,ALO,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,ANT,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,BEA,2025,test,20,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,BOR,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,COL,2025,test,18,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,GAS,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,HAD,2025,test,11,4,4.0,3,4,held12,0,4.0,4.0,3.0,4.0,4.0
+2025_Hungarian Grand Prix,HAM,2025,test,12,4,3.0,4,4,held12,0,3.0,3.0,4.0,3.0,3.0
+2025_Hungarian Grand Prix,HUL,2025,test,13,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,LAW,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,LEC,2025,test,4,3,2.0,0,4,held12,0,2.0,2.0,1.0,2.0,2.0
+2025_Hungarian Grand Prix,NOR,2025,test,1,0,1.0,2,4,held12,0,1.0,1.0,2.0,1.0,1.0
+2025_Hungarian Grand Prix,OCO,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,PIA,2025,test,2,1,0.0,1,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Hungarian Grand Prix,RUS,2025,test,3,2,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,SAI,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,STR,2025,test,7,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,TSU,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,VER,2025,test,9,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,ALB,2025,test,5,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,ALO,2025,test,8,3,4.0,3,4,held12,0,4.0,4.0,3.0,4.0,4.0
+2025_Dutch Grand Prix,ANT,2025,test,16,4,3.0,4,4,held12,0,3.0,3.0,4.0,3.0,3.0
+2025_Dutch Grand Prix,BEA,2025,test,6,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,BOR,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,COL,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,GAS,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,HAD,2025,test,3,2,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,HAM,2025,test,20,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,HUL,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,LAW,2025,test,12,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,LEC,2025,test,19,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,NOR,2025,test,18,4,1.0,1,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Dutch Grand Prix,OCO,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,PIA,2025,test,1,0,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Dutch Grand Prix,RUS,2025,test,4,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,SAI,2025,test,13,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,STR,2025,test,7,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,TSU,2025,test,9,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,VER,2025,test,2,1,2.0,2,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Azerbaijan Grand Prix,ALB,2025,test,13,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,ALO,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,ANT,2025,test,4,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,BEA,2025,test,12,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,BOR,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,COL,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,GAS,2025,test,18,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,HAD,2025,test,10,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,HAM,2025,test,8,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,HUL,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,LAW,2025,test,5,3,3.0,2,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,LEC,2025,test,9,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,NOR,2025,test,7,3,1.0,3,4,held12,0,2.0,1.0,1.0,1.0,1.0
+2025_Azerbaijan Grand Prix,OCO,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,PIA,2025,test,20,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,RUS,2025,test,2,1,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,SAI,2025,test,3,2,2.0,1,4,held12,0,1.0,2.0,2.0,2.0,2.0
+2025_Azerbaijan Grand Prix,STR,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,TSU,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,VER,2025,test,1,0,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Singapore Grand Prix,ALB,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,ALO,2025,test,7,3,4.0,3,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,ANT,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,BEA,2025,test,9,3,3.0,3,4,held12,0,4.0,4.0,3.0,4.0,4.0
+2025_Singapore Grand Prix,BOR,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,COL,2025,test,16,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,GAS,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,HAD,2025,test,11,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,HAM,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,HUL,2025,test,20,4,4.0,4,4,held12,0,3.0,3.0,4.0,3.0,3.0
+2025_Singapore Grand Prix,LAW,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,LEC,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,NOR,2025,test,3,2,3.0,3,4,held12,0,3.0,2.0,3.0,2.0,2.0
+2025_Singapore Grand Prix,OCO,2025,test,18,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,PIA,2025,test,4,3,1.0,2,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Singapore Grand Prix,RUS,2025,test,1,0,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Singapore Grand Prix,SAI,2025,test,10,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,STR,2025,test,13,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,TSU,2025,test,12,4,3.0,4,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,VER,2025,test,2,1,2.0,1,4,held12,0,2.0,3.0,2.0,3.0,3.0
+2025_Qatar Grand Prix,ALB,2025,test,11,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,ALO,2025,test,7,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,ANT,2025,test,5,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,BEA,2025,test,19,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,BOR,2025,test,13,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,COL,2025,test,14,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,GAS,2025,test,16,4,3.0,3,4,held12,0,3.0,4.0,3.0,4.0,4.0
+2025_Qatar Grand Prix,HAD,2025,test,18,4,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,HAM,2025,test,12,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,HUL,2025,test,20,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,LAW,2025,test,9,3,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,LEC,2025,test,8,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,NOR,2025,test,4,3,1.0,1,4,held12,0,1.0,1.0,1.0,1.0,1.0
+2025_Qatar Grand Prix,OCO,2025,test,15,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,PIA,2025,test,2,1,0.0,0,4,held12,0,0.0,0.0,0.0,0.0,0.0
+2025_Qatar Grand Prix,RUS,2025,test,6,3,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,SAI,2025,test,3,2,3.0,3,4,held12,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,STR,2025,test,17,4,4.0,4,4,held12,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,TSU,2025,test,10,3,4.0,4,4,held12,0,4.0,3.0,4.0,3.0,3.0
+2025_Qatar Grand Prix,VER,2025,test,1,0,2.0,2,4,held12,0,2.0,2.0,2.0,2.0,2.0
+2025_Australian Grand Prix,ALB,2025,train,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Australian Grand Prix,ALO,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,ANT,2025,train,4,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,BEA,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,BOR,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,DOO,2025,train,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,GAS,2025,train,11,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Australian Grand Prix,HAD,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,HAM,2025,train,10,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Australian Grand Prix,HUL,2025,train,7,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,LAW,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,LEC,2025,train,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Australian Grand Prix,NOR,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Australian Grand Prix,OCO,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,PIA,2025,train,9,3,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Australian Grand Prix,RUS,2025,train,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Australian Grand Prix,SAI,2025,train,18,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Australian Grand Prix,STR,2025,train,6,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Australian Grand Prix,TSU,2025,train,12,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Australian Grand Prix,VER,2025,train,2,1,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Chinese Grand Prix,ALB,2025,train,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Chinese Grand Prix,ALO,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,ANT,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Chinese Grand Prix,BEA,2025,train,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,BOR,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,DOO,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,GAS,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,HAD,2025,train,11,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Chinese Grand Prix,HAM,2025,train,19,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Chinese Grand Prix,HUL,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,LAW,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,LEC,2025,train,18,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Chinese Grand Prix,NOR,2025,train,2,1,1.0,2,4,season25,0,1.0,2.0,1.0,2.0,2.0
+2025_Chinese Grand Prix,OCO,2025,train,5,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,PIA,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Chinese Grand Prix,RUS,2025,train,3,2,2.0,1,4,season25,0,2.0,1.0,2.0,1.0,1.0
+2025_Chinese Grand Prix,SAI,2025,train,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,STR,2025,train,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Chinese Grand Prix,TSU,2025,train,16,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Chinese Grand Prix,VER,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Bahrain Grand Prix,ALB,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,ALO,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,ANT,2025,train,11,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Bahrain Grand Prix,BEA,2025,train,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,BOR,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,DOO,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,GAS,2025,train,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Bahrain Grand Prix,HAD,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,HAM,2025,train,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Bahrain Grand Prix,HUL,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,LAW,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,LEC,2025,train,4,3,2.0,1,4,season25,0,2.0,2.0,1.0,2.0,2.0
+2025_Bahrain Grand Prix,NOR,2025,train,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Bahrain Grand Prix,OCO,2025,train,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,PIA,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Bahrain Grand Prix,RUS,2025,train,2,1,1.0,2,4,season25,0,1.0,1.0,2.0,1.0,1.0
+2025_Bahrain Grand Prix,SAI,2025,train,19,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Bahrain Grand Prix,STR,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Bahrain Grand Prix,TSU,2025,train,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Bahrain Grand Prix,VER,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,ALB,2025,train,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,ALO,2025,train,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,ANT,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,BEA,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,BOR,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,DOO,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,GAS,2025,train,20,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,HAD,2025,train,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,HAM,2025,train,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,HUL,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,LAW,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,LEC,2025,train,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,NOR,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,OCO,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,PIA,2025,train,1,0,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Saudi Arabian Grand Prix,RUS,2025,train,5,3,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Saudi Arabian Grand Prix,SAI,2025,train,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,STR,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Saudi Arabian Grand Prix,TSU,2025,train,19,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Saudi Arabian Grand Prix,VER,2025,train,2,1,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Miami Grand Prix,ALB,2025,train,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Miami Grand Prix,ALO,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,ANT,2025,train,6,3,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Miami Grand Prix,BEA,2025,train,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,BOR,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,DOO,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,GAS,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,HAD,2025,train,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,HAM,2025,train,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,HUL,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,LAW,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,LEC,2025,train,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Miami Grand Prix,NOR,2025,train,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Miami Grand Prix,OCO,2025,train,12,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Miami Grand Prix,PIA,2025,train,1,0,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Miami Grand Prix,RUS,2025,train,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Miami Grand Prix,SAI,2025,train,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Miami Grand Prix,STR,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Miami Grand Prix,TSU,2025,train,10,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Miami Grand Prix,VER,2025,train,4,3,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_British Grand Prix,ALB,2025,train,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,ALO,2025,train,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_British Grand Prix,ANT,2025,train,16,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_British Grand Prix,BEA,2025,train,11,4,4.0,4,4,season25,0,3.0,4.0,3.0,4.0,4.0
+2025_British Grand Prix,BOR,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,COL,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,GAS,2025,train,6,3,3.0,3,4,season25,0,4.0,3.0,3.0,3.0,3.0
+2025_British Grand Prix,HAD,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,HAM,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_British Grand Prix,HUL,2025,train,3,2,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,LAW,2025,train,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,LEC,2025,train,14,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_British Grand Prix,NOR,2025,train,1,0,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_British Grand Prix,OCO,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,PIA,2025,train,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_British Grand Prix,RUS,2025,train,10,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_British Grand Prix,SAI,2025,train,12,4,4.0,3,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,STR,2025,train,7,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_British Grand Prix,TSU,2025,train,15,4,3.0,4,4,season25,0,3.0,3.0,4.0,3.0,3.0
+2025_British Grand Prix,VER,2025,train,5,3,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Italian Grand Prix,ALB,2025,train,7,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,ALO,2025,train,19,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Italian Grand Prix,ANT,2025,train,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Italian Grand Prix,BEA,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,BOR,2025,train,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Italian Grand Prix,COL,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,GAS,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,HAD,2025,train,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,HAM,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Italian Grand Prix,HUL,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,LAW,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,LEC,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Italian Grand Prix,NOR,2025,train,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Italian Grand Prix,OCO,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,PIA,2025,train,3,2,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Italian Grand Prix,RUS,2025,train,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Italian Grand Prix,SAI,2025,train,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,STR,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Italian Grand Prix,TSU,2025,train,13,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Italian Grand Prix,VER,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_United States Grand Prix,ALB,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,ALO,2025,train,10,3,4.0,3,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,ANT,2025,train,13,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_United States Grand Prix,BEA,2025,train,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_United States Grand Prix,BOR,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,COL,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,GAS,2025,train,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,HAD,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,HAM,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_United States Grand Prix,HUL,2025,train,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,LAW,2025,train,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,LEC,2025,train,3,2,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_United States Grand Prix,NOR,2025,train,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_United States Grand Prix,OCO,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,PIA,2025,train,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_United States Grand Prix,RUS,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_United States Grand Prix,SAI,2025,train,20,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_United States Grand Prix,STR,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_United States Grand Prix,TSU,2025,train,7,3,3.0,4,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_United States Grand Prix,VER,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Mexico City Grand Prix,ALB,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,ALO,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,ANT,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Mexico City Grand Prix,BEA,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Mexico City Grand Prix,BOR,2025,train,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,COL,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,GAS,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,HAD,2025,train,13,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Mexico City Grand Prix,HAM,2025,train,8,3,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Mexico City Grand Prix,HUL,2025,train,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,LAW,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,LEC,2025,train,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Mexico City Grand Prix,NOR,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Mexico City Grand Prix,OCO,2025,train,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,PIA,2025,train,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Mexico City Grand Prix,RUS,2025,train,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Mexico City Grand Prix,SAI,2025,train,17,4,3.0,4,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Mexico City Grand Prix,STR,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,TSU,2025,train,11,4,4.0,3,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Mexico City Grand Prix,VER,2025,train,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_São Paulo Grand Prix,ALB,2025,train,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,ALO,2025,train,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,ANT,2025,train,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_São Paulo Grand Prix,BEA,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_São Paulo Grand Prix,BOR,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,3.0,4.0,4.0
+2025_São Paulo Grand Prix,COL,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,GAS,2025,train,10,3,3.0,3,4,season25,0,3.0,3.0,4.0,3.0,3.0
+2025_São Paulo Grand Prix,HAD,2025,train,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_São Paulo Grand Prix,HAM,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,HUL,2025,train,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_São Paulo Grand Prix,LAW,2025,train,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_São Paulo Grand Prix,LEC,2025,train,19,4,2.0,2,4,season25,0,2.0,3.0,2.0,3.0,3.0
+2025_São Paulo Grand Prix,NOR,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_São Paulo Grand Prix,OCO,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,PIA,2025,train,5,3,3.0,3,4,season25,0,3.0,2.0,3.0,2.0,2.0
+2025_São Paulo Grand Prix,RUS,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_São Paulo Grand Prix,SAI,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,STR,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,TSU,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_São Paulo Grand Prix,VER,2025,train,3,2,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,ALB,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,ALO,2025,train,11,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Las Vegas Grand Prix,ANT,2025,train,3,2,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,BEA,2025,train,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,BOR,2025,train,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,COL,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,GAS,2025,train,13,4,4.0,3,4,season25,0,4.0,3.0,3.0,3.0,3.0
+2025_Las Vegas Grand Prix,HAD,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Las Vegas Grand Prix,HAM,2025,train,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,HUL,2025,train,7,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,LAW,2025,train,14,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Las Vegas Grand Prix,LEC,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Las Vegas Grand Prix,NOR,2025,train,19,4,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Las Vegas Grand Prix,OCO,2025,train,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,PIA,2025,train,20,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Las Vegas Grand Prix,RUS,2025,train,2,1,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Las Vegas Grand Prix,SAI,2025,train,5,3,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Las Vegas Grand Prix,STR,2025,train,18,4,3.0,4,4,season25,0,3.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,TSU,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Las Vegas Grand Prix,VER,2025,train,1,0,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Abu Dhabi Grand Prix,ALB,2025,train,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,ALO,2025,train,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Abu Dhabi Grand Prix,ANT,2025,train,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,BEA,2025,train,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,BOR,2025,train,11,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Abu Dhabi Grand Prix,COL,2025,train,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,GAS,2025,train,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,HAD,2025,train,17,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Abu Dhabi Grand Prix,HAM,2025,train,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,HUL,2025,train,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,LAW,2025,train,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,LEC,2025,train,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Abu Dhabi Grand Prix,NOR,2025,train,3,2,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Abu Dhabi Grand Prix,OCO,2025,train,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Abu Dhabi Grand Prix,PIA,2025,train,2,1,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Abu Dhabi Grand Prix,RUS,2025,train,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Abu Dhabi Grand Prix,SAI,2025,train,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,STR,2025,train,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Abu Dhabi Grand Prix,TSU,2025,train,14,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Abu Dhabi Grand Prix,VER,2025,train,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Japanese Grand Prix,ALB,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,ALO,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,ANT,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,BEA,2025,test,10,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,BOR,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,DOO,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,GAS,2025,test,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,HAD,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,HAM,2025,test,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,HUL,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,LAW,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,LEC,2025,test,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,NOR,2025,test,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Japanese Grand Prix,OCO,2025,test,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,PIA,2025,test,3,2,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Japanese Grand Prix,RUS,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Japanese Grand Prix,SAI,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,STR,2025,test,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,TSU,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Japanese Grand Prix,VER,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Emilia Romagna Grand Prix,ALB,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,ALO,2025,test,11,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,ANT,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,BEA,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,BOR,2025,test,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,COL,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,GAS,2025,test,13,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,HAD,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,HAM,2025,test,4,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,HUL,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,LAW,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,LEC,2025,test,6,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,NOR,2025,test,2,1,2.0,3,4,season25,0,2.0,2.0,1.0,2.0,2.0
+2025_Emilia Romagna Grand Prix,OCO,2025,test,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,PIA,2025,test,3,2,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Emilia Romagna Grand Prix,RUS,2025,test,7,3,3.0,2,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,SAI,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,STR,2025,test,15,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Emilia Romagna Grand Prix,TSU,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Emilia Romagna Grand Prix,VER,2025,test,1,0,1.0,1,4,season25,0,1.0,1.0,2.0,1.0,1.0
+2025_Monaco Grand Prix,ALB,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,ALO,2025,test,19,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,ANT,2025,test,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,BEA,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,BOR,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,COL,2025,test,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,GAS,2025,test,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,HAD,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,HAM,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,HUL,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,LAW,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,LEC,2025,test,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Monaco Grand Prix,NOR,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Monaco Grand Prix,OCO,2025,test,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Monaco Grand Prix,PIA,2025,test,3,2,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Monaco Grand Prix,RUS,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,SAI,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,STR,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,TSU,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Monaco Grand Prix,VER,2025,test,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,ALB,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,ALO,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,ANT,2025,test,18,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,BEA,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,BOR,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,COL,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,GAS,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,HAD,2025,test,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,HAM,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,HUL,2025,test,5,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,LAW,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,LEC,2025,test,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,NOR,2025,test,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Spanish Grand Prix,OCO,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,PIA,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Spanish Grand Prix,RUS,2025,test,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Spanish Grand Prix,SAI,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,TSU,2025,test,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Spanish Grand Prix,VER,2025,test,10,3,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Canadian Grand Prix,ALB,2025,test,20,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,ALO,2025,test,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,ANT,2025,test,3,2,3.0,3,4,season25,0,3.0,3.0,1.0,3.0,3.0
+2025_Canadian Grand Prix,BEA,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,BOR,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,COL,2025,test,13,4,4.0,3,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,GAS,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,HAD,2025,test,16,4,3.0,4,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,HAM,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,HUL,2025,test,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,LAW,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,LEC,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,NOR,2025,test,18,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Canadian Grand Prix,OCO,2025,test,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,PIA,2025,test,4,3,2.0,2,4,season25,0,2.0,2.0,3.0,2.0,2.0
+2025_Canadian Grand Prix,RUS,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Canadian Grand Prix,SAI,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,STR,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,TSU,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Canadian Grand Prix,VER,2025,test,2,1,1.0,1,4,season25,0,1.0,1.0,2.0,1.0,1.0
+2025_Austrian Grand Prix,ALB,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,ALO,2025,test,7,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,ANT,2025,test,19,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,BEA,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,BOR,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,COL,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,GAS,2025,test,13,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,HAD,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,HAM,2025,test,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,HUL,2025,test,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,LAW,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,LEC,2025,test,3,2,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Austrian Grand Prix,NOR,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Austrian Grand Prix,OCO,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,PIA,2025,test,2,1,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Austrian Grand Prix,RUS,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Austrian Grand Prix,SAI,2025,test,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,STR,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,TSU,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Austrian Grand Prix,VER,2025,test,18,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,ALB,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,ALO,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,ANT,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,BEA,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,BOR,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,COL,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,GAS,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,HAD,2025,test,20,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,HAM,2025,test,7,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,HUL,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,LAW,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,LEC,2025,test,3,2,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Belgian Grand Prix,NOR,2025,test,2,1,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Belgian Grand Prix,OCO,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,PIA,2025,test,1,0,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Belgian Grand Prix,RUS,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,SAI,2025,test,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,STR,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Belgian Grand Prix,TSU,2025,test,13,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Belgian Grand Prix,VER,2025,test,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,ALB,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,ALO,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,ANT,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,BEA,2025,test,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,BOR,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,COL,2025,test,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,GAS,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,HAD,2025,test,11,4,4.0,3,4,season25,0,4.0,4.0,3.0,4.0,4.0
+2025_Hungarian Grand Prix,HAM,2025,test,12,4,3.0,4,4,season25,0,3.0,3.0,4.0,3.0,3.0
+2025_Hungarian Grand Prix,HUL,2025,test,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,LAW,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,LEC,2025,test,4,3,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Hungarian Grand Prix,NOR,2025,test,1,0,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Hungarian Grand Prix,OCO,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,PIA,2025,test,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Hungarian Grand Prix,RUS,2025,test,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,SAI,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,STR,2025,test,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Hungarian Grand Prix,TSU,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Hungarian Grand Prix,VER,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,ALB,2025,test,5,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,ALO,2025,test,8,3,3.0,3,4,season25,0,3.0,4.0,3.0,4.0,4.0
+2025_Dutch Grand Prix,ANT,2025,test,16,4,4.0,4,4,season25,0,4.0,3.0,4.0,3.0,3.0
+2025_Dutch Grand Prix,BEA,2025,test,6,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,BOR,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,COL,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,GAS,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,HAD,2025,test,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,HAM,2025,test,20,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,HUL,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,LAW,2025,test,12,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,LEC,2025,test,19,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,NOR,2025,test,18,4,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Dutch Grand Prix,OCO,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,PIA,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Dutch Grand Prix,RUS,2025,test,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,SAI,2025,test,13,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Dutch Grand Prix,STR,2025,test,7,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,TSU,2025,test,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Dutch Grand Prix,VER,2025,test,2,1,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Azerbaijan Grand Prix,ALB,2025,test,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,ALO,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,ANT,2025,test,4,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,BEA,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,BOR,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,COL,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,GAS,2025,test,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,HAD,2025,test,10,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,HAM,2025,test,8,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,HUL,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,LAW,2025,test,5,3,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Azerbaijan Grand Prix,LEC,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,NOR,2025,test,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,OCO,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,PIA,2025,test,20,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,RUS,2025,test,2,1,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,SAI,2025,test,3,2,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Azerbaijan Grand Prix,STR,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Azerbaijan Grand Prix,TSU,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Azerbaijan Grand Prix,VER,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Singapore Grand Prix,ALB,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,ALO,2025,test,7,3,3.0,3,4,season25,0,3.0,4.0,3.0,4.0,4.0
+2025_Singapore Grand Prix,ANT,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,BEA,2025,test,9,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,BOR,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,COL,2025,test,16,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,GAS,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,HAD,2025,test,11,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,HAM,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,HUL,2025,test,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,LAW,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,LEC,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,NOR,2025,test,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Singapore Grand Prix,OCO,2025,test,18,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,PIA,2025,test,4,3,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0
+2025_Singapore Grand Prix,RUS,2025,test,1,0,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Singapore Grand Prix,SAI,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,STR,2025,test,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Singapore Grand Prix,TSU,2025,test,12,4,4.0,4,4,season25,0,4.0,3.0,4.0,3.0,3.0
+2025_Singapore Grand Prix,VER,2025,test,2,1,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Qatar Grand Prix,ALB,2025,test,11,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,ALO,2025,test,7,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,ANT,2025,test,5,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,BEA,2025,test,19,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,BOR,2025,test,13,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,COL,2025,test,14,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,GAS,2025,test,16,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,HAD,2025,test,18,4,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,HAM,2025,test,12,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,HUL,2025,test,20,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,LAW,2025,test,9,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,LEC,2025,test,8,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,NOR,2025,test,4,3,1.0,1,4,season25,0,1.0,1.0,1.0,1.0,1.0
+2025_Qatar Grand Prix,OCO,2025,test,15,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,PIA,2025,test,2,1,0.0,0,4,season25,0,0.0,0.0,0.0,0.0,0.0
+2025_Qatar Grand Prix,RUS,2025,test,6,3,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,SAI,2025,test,3,2,3.0,3,4,season25,0,3.0,3.0,3.0,3.0,3.0
+2025_Qatar Grand Prix,STR,2025,test,17,4,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,TSU,2025,test,10,3,4.0,4,4,season25,0,4.0,4.0,4.0,4.0,4.0
+2025_Qatar Grand Prix,VER,2025,test,1,0,2.0,2,4,season25,0,2.0,2.0,2.0,2.0,2.0

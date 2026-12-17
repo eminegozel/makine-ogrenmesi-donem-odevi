@@ -1,0 +1,13 @@
+{
+  "data/qualifying_2018_2025.json": "97ad1437148e52fd75b95f59033fd831017dc0985a6af532e256312c7fcb4ded",
+  "data/source_manifest.json": "ab8cd3eb82fe2b552c420521326ef126b994d4e1196f8bb48433175684a1bfd3",
+  "data/raw_results/source_manifest_2018_2025.json": "097afe61edd768911403fa9e270526aab5a3832f2e707b7366cde79afc7c4893",
+  "data/processed/f1_laps_2018_2026.csv": "e0b158f0c881e663863194c92ea8c6a5ee9349a0aa4b6effa21c08e1f4701969",
+  "data/processed/race_results_2018_2025.csv": "6a0fd84da72c71232b3e900a30bcf3410cc5e57ca16ec5a2a86161838eb3da26",
+  "reports/geometry/inputs.csv": "1d8434a64a105599e40df04c4be33547b09c12868f2c92434a0ebc58eab8869b",
+  "data/evaluation_protocol/protocol.json": "6483a68a1e84d1fb684889fcada6d9daaec9f4d777b6628e1f6d0fa112d064f9",
+  "data/tasks/regression.csv": "abeac5a4c1f8ae24115c7a3642575578cd76ebb82f6ee5297ac6ef9bea012874",
+  "data/tasks/clustering.csv": "7f9ed5d5a85a07a9caae8cca450de28597735b3573e799923e743de5e48b1361",
+  "data/tasks/feature_spec.json": "b4624c8c8783ce4cfa5bd2cc9f82238a5c07d96bde48778825a314811b44d005",
+  "data/tasks/cluster_eligibility.csv": "d4b72ec24e2ff59225e9c82932a1c7292c41fabe734a88468269533a96ef67cd"
+}

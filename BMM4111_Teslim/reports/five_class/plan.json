@@ -1,0 +1,23 @@
+{
+  "labels": [
+    "1",
+    "2",
+    "3",
+    "4-10",
+    "11+"
+  ],
+  "models": [
+    "pair_logistic",
+    "direct_logistic",
+    "pair_ann8",
+    "pair_ann16",
+    "direct_ann8",
+    "direct_ann16"
+  ],
+  "primary": "mean validation macro F1, first tie, no test reselection",
+  "grouped": "same held 12, stratified by five classes per race, 5 outer 3 inner folds seed 42",
+  "forward": "forward CV 2023 and 2024 equal weight, train before year; frozen 2025 and subset 12",
+  "scope": "retrospective only, held results previously reviewed",
+  "features": "nested_rank X. Pair compares distinct classes. Direct uses mean pair features per driver, optimal assignment by log probability. Grid=0 has unknown slot, grid baseline defaults to majority.",
+  "settings": "pair C=1 or tanh alpha=1 weighted by inverse pair count; direct C=1 or tanh alpha=10. seeds 42. Bootstrap 10000 by race."
+}

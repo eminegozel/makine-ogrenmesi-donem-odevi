@@ -1,0 +1,34 @@
+{
+  "test_year": 2025,
+  "external_year_excluded": 2026,
+  "folds": [
+    {
+      "validation_year": 2023,
+      "long_train_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022
+      ],
+      "recent_train_years": [
+        2022
+      ]
+    },
+    {
+      "validation_year": 2024,
+      "long_train_years": [
+        2018,
+        2019,
+        2020,
+        2021,
+        2022,
+        2023
+      ],
+      "recent_train_years": [
+        2022,
+        2023
+      ]
+    }
+  ]
+}
